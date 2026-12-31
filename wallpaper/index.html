@@ -30,14 +30,14 @@ html,body{margin:0;height:100%;background:#0b0b0d;overflow:hidden;color:#fff;fon
 <script>
 const LAGE='voll',BASIS='we',TEST=location.search.includes('test')||BASIS=='test';
 const $=i=>document.getElementById(i),B=document.body;B.classList.add(LAGE);
-const fit=()=>{$('stage').style.transform=`translate(-50%,-50%) scale(${Math.max(innerWidth/1920,innerHeight/1080)})`};addEventListener('resize',fit);fit();
+let eng=1;const fit=()=>{const m=Math.max(innerWidth/1920,innerHeight/1080);eng=Math.min(innerWidth/1920,innerHeight/1080)/m;$('stage').style.transform=`translate(-50%,-50%) scale(${m})`;for(const i of ['cover','info','buehne']){const e=$(i);e.style.transformOrigin=`calc(960px - ${e.offsetLeft}px) calc(540px - ${e.offsetTop}px)`;e.style.transform=eng<.999?`scale(${eng})`:''}};addEventListener('resize',fit);fit();
 let balkenAlt=1e12,song=null,zeilen=[],art='kein',basis=0,uhr=0,idx=-2,wieder=0;
 const jetzt=()=>song?Math.min(basis+(song.spielt?performance.now()-uhr:0),song.dauer||1e9):0;
 const hole=()=>findeText(song);
 const leer=()=>{};
 function lrc(t){const a=[];for(const l of t.split(/\r?\n/)){const m=[...l.matchAll(/\[(\d+):(\d+(?:\.\d+)?)\]/g)];if(!m.length)continue;const s=l.replace(/\[[^\]]*\]/g,'').trim();for(const x of m)a.push({t:(+x[1]*60+ +x[2])*1000,s})}return a.sort((x,y)=>x.t-y.t)}
 function text(d){art=d?d.art:'kein';zeilen=art=='mitlaufend'?lrc(d.text):art=='fest'?d.text.split(/\r?\n/).filter(x=>x.trim()).map(s=>({s})):[];
- if(!zeilen.length)art='kein';B.classList.toggle('ohne',!zeilen.length);for(const a of ['mitlaufend','fest','kein'])B.classList.toggle('art-'+a,a==art);buehneNeu();const z=$('zeilen');z.className=art;z.replaceChildren(...zeilen.map(l=>{const e=document.createElement('div');e.className='z';e.textContent=l.s||'♪';return e}));idx=-2}
+ if(!zeilen.length)art='kein';B.classList.toggle('ohne',!zeilen.length);for(const a of ['mitlaufend','fest','kein'])B.classList.toggle('art-'+a,a==art);buehneNeu();fit();const z=$('zeilen');z.className=art;z.replaceChildren(...zeilen.map(l=>{const e=document.createElement('div');e.className='z';e.textContent=l.s||'♪';return e}));idx=-2}
 function zeichne(){if(!song)return;const p=jetzt();if(p<balkenAlt||p-balkenAlt>900){balkenAlt=p;$('fort').style.transform=`scaleX(${song.dauer?p/song.dauer:0})`}
  const h=$('fenster').clientHeight;if(art=='fest'){const z=$('zeilen'),g=z.offsetHeight;z.style.transform=`translateY(${h*.35-(song.dauer?p/song.dauer:0)*g}px)`;return}
  return;let i=-1;while(i+1<zeilen.length&&zeilen[i+1].t<=p+180)i++;if(i==idx)return;const k=$('zeilen').children;if(k[idx])k[idx].classList.remove('an');idx=i;const e=k[Math.max(i,0)];if(i>=0)k[i].classList.add('an');$('zeilen').style.transform=`translateY(${h*.46-e.offsetTop-e.offsetHeight/2}px)`}
@@ -237,7 +237,7 @@ function rahmen(p,kick,dt){
  const V=i>0&&!lueckeNach(i-1)?szene(i-1):null,hv=V&&V.hook?1:0,hs=S&&S.hook?1:0,ub=raus(alt/420);let l=hs?(hv?1:ub):hv?1-ub:0;if(leer&&hs)l=1-raus(seit/420);
  if(l>0){X.setTransform(1,0,0,1,0,0);X.clearRect(0,0,A.w,A.h);const g=G;G=X;G.save();flut(l);G.fillStyle=akz;G.fill();G.clip();const t=hs?S:V;if(t&&t.wand)wand(t,p,kick,l);G.restore();G=g;lade(T.flut,F)}
  lade(T.text,C);
- const J=[0,0,0,0];J[von]+=m>0?1-m:1;if(m>0)J[sz]+=m;const gf=[[.5,.12,.25],[.75,.24,.02],[.55,.2,.04],[.08,.35,.6]],GL=[0,1,2].map(k=>J.reduce((s,x,n)=>s+x*gf[n][k],0)),R=[A.x,A.y,A.w,A.h],quad=()=>gl.drawArrays(gl.TRIANGLE_STRIP,0,4);
+ const J=[0,0,0,0];J[von]+=m>0?1-m:1;if(m>0)J[sz]+=m;const gf=[[.5,.12,.25],[.75,.24,.02],[.55,.2,.04],[.08,.35,.6]],GL=[0,1,2].map(k=>J.reduce((s,x,n)=>s+x*gf[n][k],0)),R=[960-960*eng,540-540*eng,1920*eng,1080*eng],quad=()=>gl.drawArrays(gl.TRIANGLE_STRIP,0,4);
  gl.activeTexture(gl.TEXTURE0);gl.disable(gl.BLEND);gl.bindFramebuffer(gl.FRAMEBUFFER,fbo);gl.viewport(0,0,BW,BH);P.welt({uR:[0,0,W,H],uT:uhrT,uM:m,uK:kick,uE:kraft,uBlitz:blitz,uBS:blitzS,uA:von,uB:sz});quad();
  gl.bindFramebuffer(gl.FRAMEBUFFER,null);gl.viewport(0,0,GLC.width,GLC.height);gl.bindTexture(gl.TEXTURE_2D,T.welt);P.bild({uR:[0,0,W,H],uS:0,uT:uhrT,uD:HAUPT?.62:.92});quad();
  gl.enable(gl.BLEND);
