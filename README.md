@@ -38,7 +38,7 @@ The settings panel follows the language of Wallpaper Engine. If shaking and flas
 ## If the lyrics stand still or show the wrong song
 
 - Wallpaper Engine pauses wallpapers while another window is in front, depending on your settings. Set *Settings → Performance → Other application focused* and *maximized* to **Keep running**.
-- Wallpaper Engine follows the player Windows considers current. A video in the browser can take over from your music player. Close it, or block the browser in the media settings of Wallpaper Engine.
+- Only music apps count. The wallpaper ignores everything that reports no album, which is how it tells Spotify from videos on YouTube or TikTok. While a video is playing, the current song keeps running on its own clock. A music player that sends no album name is ignored too.
 
 ## Where the lyrics come from
 

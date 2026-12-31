@@ -541,15 +541,24 @@ const wePos=()=>we.pos+(we.spielt?performance.now()-we.zeit:0);
 function weStand(){const an=we.titel&&!we.aus;B.classList.toggle('ruhe',!an);
  if(!an){coverBild=null;setze({id:'ruhe',titel:'',von:'',spielt:true,pos:performance.now()%240000,dauer:240000,bild:false});return}
  const p=wePos();setze({id:we.von+'|'+we.titel,titel:we.titel,von:we.von,album:we.album,genre:we.genre,spielt:we.spielt,pos:we.dauer?Math.min(p,we.dauer):p,dauer:we.dauer,bild:false});$('cover').style.visibility=we.bild?'':'hidden'}
-const wenn=(n,f)=>{if(window[n])window[n](f)};
+const wenn=(n,f)=>{if(!window[n])return;const m=/^wallpaperRegisterMedia(Properties|Thumbnail|Playback|Timeline)Listener$/.exec(n);if(!m){window[n](f);return}echt[m[1]]=f;window[n](e=>melde(m[1],e))};
+// Meldungen warten 150 ms: Wallpaper Engine schickt den Stand einer neuen Quelle teils vor ihrem Titel
+const echt={};let stapel=[],stapelUhr=0,fremd=false;
+function melde(a,e){stapel.push([a,e,performance.now()]);if(!stapelUhr)stapelUhr=setTimeout(verteile,150)}
+function verteile(){stapelUhr=0;const S=stapel;stapel=[];const P=S.filter(x=>x[0]=='Properties').pop();
+ if(P){const e=P[1];if(e.title&&!e.albumTitle){fremd=true;return}fremd=false;echt.Properties(e)}else if(fremd)return;
+ for(const [a,e,t] of S){if(a=='Properties')continue;const alt=performance.now()-t,w=we.spielt;
+  if(a=='Timeline')echt.Timeline({position:e.position,duration:e.duration},alt);else echt[a](e);
+  if(a=='Playback'&&w!=we.spielt){we.pos+=we.spielt?alt:-alt;we.pos=Math.max(0,we.pos);weStand()}}}
+const fremdEnde=()=>{if(fremd&&we.titel&&we.spielt&&we.dauer&&wePos()>=we.dauer-300){we.titel='';we.pos=0;weStand()}};setInterval(fremdEnde,500);
 wenn('wallpaperRegisterMediaStatusListener',e=>{if(!e.enabled){we.titel='';weStand()}});
 wenn('wallpaperRegisterMediaPropertiesListener',e=>{if(e.title==we.titel&&e.artist==we.von)return;we.titel=e.title||'';we.von=e.artist||e.albumArtist||'';we.album=e.albumTitle||'';we.genre=e.genres||'';const n=performance.now();if(wechselT>0){altDauer=we.dauer;if(n-we.stelle>1500||wePos()>5000){we.pos=0;we.dauer=0;we.zeit=n;rest=[];altPos=-1}}wechselT=n;weStand()});
 wenn('wallpaperRegisterMediaThumbnailListener',e=>{we.bild=/base64,./.test(e.thumbnail||'')?e.thumbnail:'';if(we.bild)$('cover').src=we.bild;else coverBild=null;weStand()});
 wenn('wallpaperRegisterMediaPlaybackListener',e=>{const m=window.wallpaperMediaIntegration||{PLAYBACK_PLAYING:1,PLAYBACK_STOPPED:0};we.pos=wePos();we.zeit=performance.now();rest=[];we.spielt=e.state===m.PLAYBACK_PLAYING;we.aus=e.state===m.PLAYBACK_STOPPED;weStand()});
 let rest=[],altPos=-1,ganz=true,wechselT=-1e9,altDauer=0;
-wenn('wallpaperRegisterMediaTimelineListener',e=>{const n=performance.now(),pos=e.position*1000,dau=(e.duration||0)*1000;if(!(pos>=0))return;
+wenn('wallpaperRegisterMediaTimelineListener',(e,alt=0)=>{const n=performance.now()-alt,pos=e.position*1000,dau=(e.duration||0)*1000;if(!(pos>=0))return;
  if(n-wechselT<6000&&altDauer&&Math.abs(dau-altDauer)<900&&pos>n-wechselT+8000)return; // Nachzügler vom vorigen Song
- we.stelle=n;we.dauer=dau;if(pos==altPos&&we.spielt&&pos>0){weStand();return}altPos=pos;if(pos%1000)ganz=false;const uhrW=wePos(),d=pos-uhrW;
+ we.stelle=n;we.dauer=dau;const w0=wePos()-(we.spielt?alt:0);if(pos==altPos&&we.spielt&&pos>0){weStand();return}altPos=pos;if(pos%1000)ganz=false;const uhrW=w0,d=pos-uhrW;
  if(!we.spielt||!rest.length||d>1700||d<-2600){we.pos=pos+(ganz&&pos>0&&we.spielt?450:0);we.zeit=n;rest=[pos-we.pos]}
  else{rest.push(d);if(rest.length>8)rest.shift();const k=Math.max(...rest)+(ganz?900/(rest.length+1):0);we.pos=uhrW+k;we.zeit=n;rest=rest.map(x=>x-k)}weStand()});
 wenn('wallpaperRegisterAudioListener',window.livelyAudioListener);

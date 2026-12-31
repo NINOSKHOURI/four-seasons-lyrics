@@ -1,639 +1,668 @@
 {
-	"contentrating": "Everyone",
-	"description": "Turns the song you are playing into a live edit. Words slam in one by one, the key word hits huge right inside the line, and a camera flies from line to line. The picture shows what is being sung: eyes, fire, moon, city, money and many more. Upcoming words are already visible, so you can sing along. Pause brakes everything like a tape. Works with Spotify and any player that shows up in the Windows media overlay. Menus in 12 languages.",
-	"file": "index.html",
-	"general": {
-		"properties": {
-			"language": {
-				"order": 0,
-				"index": 0,
-				"type": "combo",
-				"text": "user_language",
-				"value": "en",
-				"options": [
-					{
-						"label": "English",
-						"value": "en"
-					},
-					{
-						"label": "Deutsch",
-						"value": "de"
-					},
-					{
-						"label": "Русский",
-						"value": "ru"
-					},
-					{
-						"label": "Magyar",
-						"value": "hu"
-					},
-					{
-						"label": "Español",
-						"value": "es"
-					},
-					{
-						"label": "Français",
-						"value": "fr"
-					},
-					{
-						"label": "Italiano",
-						"value": "it"
-					},
-					{
-						"label": "Português",
-						"value": "pt"
-					},
-					{
-						"label": "Polski",
-						"value": "pl"
-					},
-					{
-						"label": "Türkçe",
-						"value": "tr"
-					},
-					{
-						"label": "Українська",
-						"value": "uk"
-					},
-					{
-						"label": "Nederlands",
-						"value": "nl"
-					}
-				]
+	"contentrating" : "Everyone",
+	"description" : "Turns the song you are playing into a live edit. Words slam in one by one, the key word hits huge right inside the line, and a camera flies from line to line. The picture shows what is being sung: eyes, fire, moon, city, money and many more. Upcoming words are already visible, so you can sing along. Pause brakes everything like a tape. Works with Spotify and any player that shows up in the Windows media overlay. Menus in 12 languages.",
+	"file" : "index.html",
+	"general" : 
+	{
+		"localization" : 
+		{
+			"de-de" : 
+			{
+				"user_covertint" : "Mit Coverfarbe tönen",
+				"user_effects" : "Edit-Effekte",
+				"user_effects_calm" : "Ruhig",
+				"user_effects_edit" : "Edit",
+				"user_effects_insane" : "Extrem",
+				"user_emphasis" : "Wichtige Wörter hervorheben",
+				"user_emphasis_normal" : "Normal",
+				"user_emphasis_off" : "Aus",
+				"user_emphasis_strong" : "Stark",
+				"user_framerate" : "Bildrate",
+				"user_framerate_we" : "Limit von Wallpaper Engine",
+				"user_language" : "Sprache auf dem Bildschirm",
+				"user_lyricsoffset" : "Songtext verschieben (Sekunden)",
+				"user_theme" : "Thema",
+				"user_theme_0" : "Frühling",
+				"user_theme_1" : "Sommer",
+				"user_theme_10" : "Gold",
+				"user_theme_11" : "Zorn",
+				"user_theme_2" : "Herbst",
+				"user_theme_3" : "Winter",
+				"user_theme_4" : "Liebe",
+				"user_theme_5" : "Nacht",
+				"user_theme_6" : "Regen",
+				"user_theme_7" : "Ozean",
+				"user_theme_8" : "Großstadt",
+				"user_theme_9" : "Party",
+				"user_theme_auto" : "Automatisch (passend zum Song)"
 			},
-			"theme": {
-				"order": 1,
-				"index": 1,
-				"type": "combo",
-				"text": "user_theme",
-				"value": "auto",
-				"options": [
-					{
-						"label": "user_theme_auto",
-						"value": "auto"
-					},
-					{
-						"label": "user_theme_4",
-						"value": "4"
-					},
-					{
-						"label": "user_theme_5",
-						"value": "5"
-					},
-					{
-						"label": "user_theme_6",
-						"value": "6"
-					},
-					{
-						"label": "user_theme_7",
-						"value": "7"
-					},
-					{
-						"label": "user_theme_8",
-						"value": "8"
-					},
-					{
-						"label": "user_theme_9",
-						"value": "9"
-					},
-					{
-						"label": "user_theme_10",
-						"value": "10"
-					},
-					{
-						"label": "user_theme_11",
-						"value": "11"
-					},
-					{
-						"label": "user_theme_0",
-						"value": "0"
-					},
-					{
-						"label": "user_theme_1",
-						"value": "1"
-					},
-					{
-						"label": "user_theme_2",
-						"value": "2"
-					},
-					{
-						"label": "user_theme_3",
-						"value": "3"
-					}
-				]
+			"en-us" : 
+			{
+				"user_covertint" : "Tint with cover colour",
+				"user_effects" : "Edit effects",
+				"user_effects_calm" : "Calm",
+				"user_effects_edit" : "Edit",
+				"user_effects_insane" : "Insane",
+				"user_emphasis" : "Highlight key words",
+				"user_emphasis_normal" : "Normal",
+				"user_emphasis_off" : "Off",
+				"user_emphasis_strong" : "Strong",
+				"user_framerate" : "Frame rate",
+				"user_framerate_we" : "Limit of Wallpaper Engine",
+				"user_language" : "Language on screen",
+				"user_lyricsoffset" : "Lyrics timing (seconds)",
+				"user_theme" : "Theme",
+				"user_theme_0" : "Spring",
+				"user_theme_1" : "Summer",
+				"user_theme_10" : "Gold",
+				"user_theme_11" : "Fury",
+				"user_theme_2" : "Autumn",
+				"user_theme_3" : "Winter",
+				"user_theme_4" : "Love",
+				"user_theme_5" : "Night",
+				"user_theme_6" : "Rain",
+				"user_theme_7" : "Ocean",
+				"user_theme_8" : "City",
+				"user_theme_9" : "Party",
+				"user_theme_auto" : "Automatic (matches the song)"
 			},
-			"effects": {
-				"order": 2,
-				"index": 2,
-				"type": "combo",
-				"text": "user_effects",
-				"value": "1",
-				"options": [
-					{
-						"label": "user_effects_calm",
-						"value": "0.35"
-					},
-					{
-						"label": "user_effects_edit",
-						"value": "1"
-					},
-					{
-						"label": "user_effects_insane",
-						"value": "1.5"
-					}
-				]
+			"es-419" : 
+			{
+				"user_covertint" : "Teñir con el color de la portada",
+				"user_effects" : "Efectos de edit",
+				"user_effects_calm" : "Tranquilo",
+				"user_effects_edit" : "Edit",
+				"user_effects_insane" : "Extremo",
+				"user_emphasis" : "Resaltar palabras clave",
+				"user_emphasis_normal" : "Normal",
+				"user_emphasis_off" : "No",
+				"user_emphasis_strong" : "Fuerte",
+				"user_framerate" : "Fotogramas por segundo",
+				"user_framerate_we" : "Límite de Wallpaper Engine",
+				"user_language" : "Idioma en pantalla",
+				"user_lyricsoffset" : "Ajuste de la letra (segundos)",
+				"user_theme" : "Tema",
+				"user_theme_0" : "Primavera",
+				"user_theme_1" : "Verano",
+				"user_theme_10" : "Oro",
+				"user_theme_11" : "Furia",
+				"user_theme_2" : "Otoño",
+				"user_theme_3" : "Invierno",
+				"user_theme_4" : "Amor",
+				"user_theme_5" : "Noche",
+				"user_theme_6" : "Lluvia",
+				"user_theme_7" : "Océano",
+				"user_theme_8" : "Ciudad",
+				"user_theme_9" : "Fiesta",
+				"user_theme_auto" : "Automático (según la canción)"
 			},
-			"emphasis": {
-				"order": 3,
-				"index": 3,
-				"type": "combo",
-				"text": "user_emphasis",
-				"value": "1",
-				"options": [
-					{
-						"label": "user_emphasis_off",
-						"value": "0"
-					},
-					{
-						"label": "user_emphasis_normal",
-						"value": "1"
-					},
-					{
-						"label": "user_emphasis_strong",
-						"value": "2"
-					}
-				]
+			"es-es" : 
+			{
+				"user_covertint" : "Teñir con el color de la portada",
+				"user_effects" : "Efectos de edit",
+				"user_effects_calm" : "Tranquilo",
+				"user_effects_edit" : "Edit",
+				"user_effects_insane" : "Extremo",
+				"user_emphasis" : "Resaltar palabras clave",
+				"user_emphasis_normal" : "Normal",
+				"user_emphasis_off" : "No",
+				"user_emphasis_strong" : "Fuerte",
+				"user_framerate" : "Fotogramas por segundo",
+				"user_framerate_we" : "Límite de Wallpaper Engine",
+				"user_language" : "Idioma en pantalla",
+				"user_lyricsoffset" : "Ajuste de la letra (segundos)",
+				"user_theme" : "Tema",
+				"user_theme_0" : "Primavera",
+				"user_theme_1" : "Verano",
+				"user_theme_10" : "Oro",
+				"user_theme_11" : "Furia",
+				"user_theme_2" : "Otoño",
+				"user_theme_3" : "Invierno",
+				"user_theme_4" : "Amor",
+				"user_theme_5" : "Noche",
+				"user_theme_6" : "Lluvia",
+				"user_theme_7" : "Océano",
+				"user_theme_8" : "Ciudad",
+				"user_theme_9" : "Fiesta",
+				"user_theme_auto" : "Automático (según la canción)"
 			},
-			"covertint": {
-				"order": 4,
-				"index": 4,
-				"type": "bool",
-				"text": "user_covertint",
-				"value": true
+			"fr-fr" : 
+			{
+				"user_covertint" : "Teinter avec la couleur de la pochette",
+				"user_effects" : "Effets d'edit",
+				"user_effects_calm" : "Calme",
+				"user_effects_edit" : "Edit",
+				"user_effects_insane" : "Extrême",
+				"user_emphasis" : "Mettre en valeur les mots clés",
+				"user_emphasis_normal" : "Normal",
+				"user_emphasis_off" : "Non",
+				"user_emphasis_strong" : "Fort",
+				"user_framerate" : "Images par seconde",
+				"user_framerate_we" : "Limite de Wallpaper Engine",
+				"user_language" : "Langue à l'écran",
+				"user_lyricsoffset" : "Décalage des paroles (secondes)",
+				"user_theme" : "Thème",
+				"user_theme_0" : "Printemps",
+				"user_theme_1" : "Été",
+				"user_theme_10" : "Or",
+				"user_theme_11" : "Rage",
+				"user_theme_2" : "Automne",
+				"user_theme_3" : "Hiver",
+				"user_theme_4" : "Amour",
+				"user_theme_5" : "Nuit",
+				"user_theme_6" : "Pluie",
+				"user_theme_7" : "Océan",
+				"user_theme_8" : "Ville",
+				"user_theme_9" : "Fête",
+				"user_theme_auto" : "Automatique (selon la chanson)"
 			},
-			"lyricsoffset": {
-				"order": 5,
-				"index": 5,
-				"type": "slider",
-				"text": "user_lyricsoffset",
-				"min": -3,
-				"max": 3,
-				"step": 0.1,
-				"precision": 1,
-				"fraction": true,
-				"value": 0
+			"hu-hu" : 
+			{
+				"user_covertint" : "Színezés a borító színével",
+				"user_effects" : "Edit effektek",
+				"user_effects_calm" : "Nyugodt",
+				"user_effects_edit" : "Edit",
+				"user_effects_insane" : "Őrült",
+				"user_emphasis" : "Kulcsszavak kiemelése",
+				"user_emphasis_normal" : "Normál",
+				"user_emphasis_off" : "Ki",
+				"user_emphasis_strong" : "Erős",
+				"user_framerate" : "Képkockasebesség",
+				"user_framerate_we" : "Wallpaper Engine korlátja",
+				"user_language" : "Képernyő nyelve",
+				"user_lyricsoffset" : "Dalszöveg eltolása (másodperc)",
+				"user_theme" : "Téma",
+				"user_theme_0" : "Tavasz",
+				"user_theme_1" : "Nyár",
+				"user_theme_10" : "Arany",
+				"user_theme_11" : "Düh",
+				"user_theme_2" : "Ősz",
+				"user_theme_3" : "Tél",
+				"user_theme_4" : "Szerelem",
+				"user_theme_5" : "Éjszaka",
+				"user_theme_6" : "Eső",
+				"user_theme_7" : "Óceán",
+				"user_theme_8" : "Város",
+				"user_theme_9" : "Buli",
+				"user_theme_auto" : "Automatikus (a dalhoz illő)"
 			},
-			"framerate": {
-				"order": 6,
-				"index": 6,
-				"type": "combo",
-				"text": "user_framerate",
-				"value": "60",
-				"options": [
-					{
-						"label": "60 FPS",
-						"value": "60"
-					},
-					{
-						"label": "120 FPS",
-						"value": "120"
-					},
-					{
-						"label": "30 FPS",
-						"value": "30"
-					},
-					{
-						"label": "user_framerate_we",
-						"value": "0"
-					}
-				]
+			"it-it" : 
+			{
+				"user_covertint" : "Tinta con il colore della copertina",
+				"user_effects" : "Effetti edit",
+				"user_effects_calm" : "Calmo",
+				"user_effects_edit" : "Edit",
+				"user_effects_insane" : "Estremo",
+				"user_emphasis" : "Evidenzia le parole chiave",
+				"user_emphasis_normal" : "Normale",
+				"user_emphasis_off" : "No",
+				"user_emphasis_strong" : "Forte",
+				"user_framerate" : "Fotogrammi al secondo",
+				"user_framerate_we" : "Limite di Wallpaper Engine",
+				"user_language" : "Lingua sullo schermo",
+				"user_lyricsoffset" : "Sfasamento del testo (secondi)",
+				"user_theme" : "Tema",
+				"user_theme_0" : "Primavera",
+				"user_theme_1" : "Estate",
+				"user_theme_10" : "Oro",
+				"user_theme_11" : "Furia",
+				"user_theme_2" : "Autunno",
+				"user_theme_3" : "Inverno",
+				"user_theme_4" : "Amore",
+				"user_theme_5" : "Notte",
+				"user_theme_6" : "Pioggia",
+				"user_theme_7" : "Oceano",
+				"user_theme_8" : "Città",
+				"user_theme_9" : "Festa",
+				"user_theme_auto" : "Automatico (in base al brano)"
 			},
-			"schemecolor": {
-				"order": 7,
-				"text": "ui_browse_properties_scheme_color",
-				"type": "color",
-				"value": "0 0 0"
+			"nl-nl" : 
+			{
+				"user_covertint" : "Tinten met de hoeskleur",
+				"user_effects" : "Edit-effecten",
+				"user_effects_calm" : "Rustig",
+				"user_effects_edit" : "Edit",
+				"user_effects_insane" : "Extreem",
+				"user_emphasis" : "Belangrijke woorden benadrukken",
+				"user_emphasis_normal" : "Normaal",
+				"user_emphasis_off" : "Uit",
+				"user_emphasis_strong" : "Sterk",
+				"user_framerate" : "Beeldsnelheid",
+				"user_framerate_we" : "Limiet van Wallpaper Engine",
+				"user_language" : "Taal op het scherm",
+				"user_lyricsoffset" : "Timing van de tekst (seconden)",
+				"user_theme" : "Thema",
+				"user_theme_0" : "Lente",
+				"user_theme_1" : "Zomer",
+				"user_theme_10" : "Goud",
+				"user_theme_11" : "Woede",
+				"user_theme_2" : "Herfst",
+				"user_theme_3" : "Winter",
+				"user_theme_4" : "Liefde",
+				"user_theme_5" : "Nacht",
+				"user_theme_6" : "Regen",
+				"user_theme_7" : "Oceaan",
+				"user_theme_8" : "Stad",
+				"user_theme_9" : "Feest",
+				"user_theme_auto" : "Automatisch (past bij het nummer)"
+			},
+			"pl-pl" : 
+			{
+				"user_covertint" : "Zabarwienie kolorem okładki",
+				"user_effects" : "Efekty edit",
+				"user_effects_calm" : "Spokojne",
+				"user_effects_edit" : "Edit",
+				"user_effects_insane" : "Szalone",
+				"user_emphasis" : "Wyróżniaj ważne słowa",
+				"user_emphasis_normal" : "Normalnie",
+				"user_emphasis_off" : "Wył.",
+				"user_emphasis_strong" : "Mocno",
+				"user_framerate" : "Klatki na sekundę",
+				"user_framerate_we" : "Limit Wallpaper Engine",
+				"user_language" : "Język na ekranie",
+				"user_lyricsoffset" : "Przesunięcie tekstu (sekundy)",
+				"user_theme" : "Motyw",
+				"user_theme_0" : "Wiosna",
+				"user_theme_1" : "Lato",
+				"user_theme_10" : "Złoto",
+				"user_theme_11" : "Furia",
+				"user_theme_2" : "Jesień",
+				"user_theme_3" : "Zima",
+				"user_theme_4" : "Miłość",
+				"user_theme_5" : "Noc",
+				"user_theme_6" : "Deszcz",
+				"user_theme_7" : "Ocean",
+				"user_theme_8" : "Miasto",
+				"user_theme_9" : "Impreza",
+				"user_theme_auto" : "Automatycznie (do utworu)"
+			},
+			"pt-br" : 
+			{
+				"user_covertint" : "Tingir com a cor da capa",
+				"user_effects" : "Efeitos de edit",
+				"user_effects_calm" : "Calmo",
+				"user_effects_edit" : "Edit",
+				"user_effects_insane" : "Extremo",
+				"user_emphasis" : "Destacar palavras-chave",
+				"user_emphasis_normal" : "Normal",
+				"user_emphasis_off" : "Não",
+				"user_emphasis_strong" : "Forte",
+				"user_framerate" : "Quadros por segundo",
+				"user_framerate_we" : "Limite do Wallpaper Engine",
+				"user_language" : "Idioma na tela",
+				"user_lyricsoffset" : "Ajuste da letra (segundos)",
+				"user_theme" : "Tema",
+				"user_theme_0" : "Primavera",
+				"user_theme_1" : "Verão",
+				"user_theme_10" : "Ouro",
+				"user_theme_11" : "Fúria",
+				"user_theme_2" : "Outono",
+				"user_theme_3" : "Inverno",
+				"user_theme_4" : "Amor",
+				"user_theme_5" : "Noite",
+				"user_theme_6" : "Chuva",
+				"user_theme_7" : "Oceano",
+				"user_theme_8" : "Cidade",
+				"user_theme_9" : "Festa",
+				"user_theme_auto" : "Automático (conforme a música)"
+			},
+			"pt-pt" : 
+			{
+				"user_covertint" : "Tingir com a cor da capa",
+				"user_effects" : "Efeitos de edit",
+				"user_effects_calm" : "Calmo",
+				"user_effects_edit" : "Edit",
+				"user_effects_insane" : "Extremo",
+				"user_emphasis" : "Destacar palavras-chave",
+				"user_emphasis_normal" : "Normal",
+				"user_emphasis_off" : "Não",
+				"user_emphasis_strong" : "Forte",
+				"user_framerate" : "Quadros por segundo",
+				"user_framerate_we" : "Limite do Wallpaper Engine",
+				"user_language" : "Idioma na tela",
+				"user_lyricsoffset" : "Ajuste da letra (segundos)",
+				"user_theme" : "Tema",
+				"user_theme_0" : "Primavera",
+				"user_theme_1" : "Verão",
+				"user_theme_10" : "Ouro",
+				"user_theme_11" : "Fúria",
+				"user_theme_2" : "Outono",
+				"user_theme_3" : "Inverno",
+				"user_theme_4" : "Amor",
+				"user_theme_5" : "Noite",
+				"user_theme_6" : "Chuva",
+				"user_theme_7" : "Oceano",
+				"user_theme_8" : "Cidade",
+				"user_theme_9" : "Festa",
+				"user_theme_auto" : "Automático (conforme a música)"
+			},
+			"ru-ru" : 
+			{
+				"user_covertint" : "Оттенок в цвет обложки",
+				"user_effects" : "Эффекты эдита",
+				"user_effects_calm" : "Спокойно",
+				"user_effects_edit" : "Эдит",
+				"user_effects_insane" : "Безумно",
+				"user_emphasis" : "Выделять ключевые слова",
+				"user_emphasis_normal" : "Обычно",
+				"user_emphasis_off" : "Выкл.",
+				"user_emphasis_strong" : "Сильно",
+				"user_framerate" : "Частота кадров",
+				"user_framerate_we" : "Лимит Wallpaper Engine",
+				"user_language" : "Язык на экране",
+				"user_lyricsoffset" : "Сдвиг текста (секунды)",
+				"user_theme" : "Тема",
+				"user_theme_0" : "Весна",
+				"user_theme_1" : "Лето",
+				"user_theme_10" : "Золото",
+				"user_theme_11" : "Ярость",
+				"user_theme_2" : "Осень",
+				"user_theme_3" : "Зима",
+				"user_theme_4" : "Любовь",
+				"user_theme_5" : "Ночь",
+				"user_theme_6" : "Дождь",
+				"user_theme_7" : "Океан",
+				"user_theme_8" : "Город",
+				"user_theme_9" : "Вечеринка",
+				"user_theme_auto" : "Автоматически (под песню)"
+			},
+			"tr-tr" : 
+			{
+				"user_covertint" : "Kapak rengiyle renklendir",
+				"user_effects" : "Edit efektleri",
+				"user_effects_calm" : "Sakin",
+				"user_effects_edit" : "Edit",
+				"user_effects_insane" : "Çılgın",
+				"user_emphasis" : "Önemli kelimeleri vurgula",
+				"user_emphasis_normal" : "Normal",
+				"user_emphasis_off" : "Kapalı",
+				"user_emphasis_strong" : "Güçlü",
+				"user_framerate" : "Kare hızı",
+				"user_framerate_we" : "Wallpaper Engine sınırı",
+				"user_language" : "Ekran dili",
+				"user_lyricsoffset" : "Söz zamanlaması (saniye)",
+				"user_theme" : "Tema",
+				"user_theme_0" : "İlkbahar",
+				"user_theme_1" : "Yaz",
+				"user_theme_10" : "Altın",
+				"user_theme_11" : "Öfke",
+				"user_theme_2" : "Sonbahar",
+				"user_theme_3" : "Kış",
+				"user_theme_4" : "Aşk",
+				"user_theme_5" : "Gece",
+				"user_theme_6" : "Yağmur",
+				"user_theme_7" : "Okyanus",
+				"user_theme_8" : "Şehir",
+				"user_theme_9" : "Parti",
+				"user_theme_auto" : "Otomatik (şarkıya göre)"
+			},
+			"uk-ua" : 
+			{
+				"user_covertint" : "Відтінок у колір обкладинки",
+				"user_effects" : "Ефекти едиту",
+				"user_effects_calm" : "Спокійно",
+				"user_effects_edit" : "Едит",
+				"user_effects_insane" : "Шалено",
+				"user_emphasis" : "Виділяти ключові слова",
+				"user_emphasis_normal" : "Звичайно",
+				"user_emphasis_off" : "Вимк.",
+				"user_emphasis_strong" : "Сильно",
+				"user_framerate" : "Частота кадрів",
+				"user_framerate_we" : "Ліміт Wallpaper Engine",
+				"user_language" : "Мова на екрані",
+				"user_lyricsoffset" : "Зсув тексту (секунди)",
+				"user_theme" : "Тема",
+				"user_theme_0" : "Весна",
+				"user_theme_1" : "Літо",
+				"user_theme_10" : "Золото",
+				"user_theme_11" : "Лють",
+				"user_theme_2" : "Осінь",
+				"user_theme_3" : "Зима",
+				"user_theme_4" : "Кохання",
+				"user_theme_5" : "Ніч",
+				"user_theme_6" : "Дощ",
+				"user_theme_7" : "Океан",
+				"user_theme_8" : "Місто",
+				"user_theme_9" : "Вечірка",
+				"user_theme_auto" : "Автоматично (під пісню)"
 			}
 		},
-		"supportsaudioprocessing": true,
-		"localization": {
-			"en-us": {
-				"user_language": "Language on screen",
-				"user_theme": "Theme",
-				"user_theme_auto": "Automatic (matches the song)",
-				"user_emphasis": "Highlight key words",
-				"user_emphasis_off": "Off",
-				"user_emphasis_normal": "Normal",
-				"user_emphasis_strong": "Strong",
-				"user_effects": "Edit effects",
-				"user_effects_calm": "Calm",
-				"user_effects_edit": "Edit",
-				"user_effects_insane": "Insane",
-				"user_covertint": "Tint with cover colour",
-				"user_lyricsoffset": "Lyrics timing (seconds)",
-				"user_framerate": "Frame rate",
-				"user_framerate_we": "Limit of Wallpaper Engine",
-				"user_theme_0": "Spring",
-				"user_theme_1": "Summer",
-				"user_theme_2": "Autumn",
-				"user_theme_3": "Winter",
-				"user_theme_4": "Love",
-				"user_theme_5": "Night",
-				"user_theme_6": "Rain",
-				"user_theme_7": "Ocean",
-				"user_theme_8": "City",
-				"user_theme_9": "Party",
-				"user_theme_10": "Gold",
-				"user_theme_11": "Fury"
+		"properties" : 
+		{
+			"covertint" : 
+			{
+				"index" : 4,
+				"order" : 104,
+				"text" : "user_covertint",
+				"type" : "bool",
+				"value" : true
 			},
-			"de-de": {
-				"user_language": "Sprache auf dem Bildschirm",
-				"user_theme": "Thema",
-				"user_theme_auto": "Automatisch (passend zum Song)",
-				"user_emphasis": "Wichtige Wörter hervorheben",
-				"user_emphasis_off": "Aus",
-				"user_emphasis_normal": "Normal",
-				"user_emphasis_strong": "Stark",
-				"user_effects": "Edit-Effekte",
-				"user_effects_calm": "Ruhig",
-				"user_effects_edit": "Edit",
-				"user_effects_insane": "Extrem",
-				"user_covertint": "Mit Coverfarbe tönen",
-				"user_lyricsoffset": "Songtext verschieben (Sekunden)",
-				"user_framerate": "Bildrate",
-				"user_framerate_we": "Limit von Wallpaper Engine",
-				"user_theme_0": "Frühling",
-				"user_theme_1": "Sommer",
-				"user_theme_2": "Herbst",
-				"user_theme_3": "Winter",
-				"user_theme_4": "Liebe",
-				"user_theme_5": "Nacht",
-				"user_theme_6": "Regen",
-				"user_theme_7": "Ozean",
-				"user_theme_8": "Großstadt",
-				"user_theme_9": "Party",
-				"user_theme_10": "Gold",
-				"user_theme_11": "Zorn"
+			"effects" : 
+			{
+				"index" : 2,
+				"options" : 
+				[
+					{
+						"label" : "user_effects_calm",
+						"value" : "0.35"
+					},
+					{
+						"label" : "user_effects_edit",
+						"value" : "1"
+					},
+					{
+						"label" : "user_effects_insane",
+						"value" : "1.5"
+					}
+				],
+				"order" : 102,
+				"text" : "user_effects",
+				"type" : "combo",
+				"value" : "1"
 			},
-			"ru-ru": {
-				"user_language": "Язык на экране",
-				"user_theme": "Тема",
-				"user_theme_auto": "Автоматически (под песню)",
-				"user_emphasis": "Выделять ключевые слова",
-				"user_emphasis_off": "Выкл.",
-				"user_emphasis_normal": "Обычно",
-				"user_emphasis_strong": "Сильно",
-				"user_effects": "Эффекты эдита",
-				"user_effects_calm": "Спокойно",
-				"user_effects_edit": "Эдит",
-				"user_effects_insane": "Безумно",
-				"user_covertint": "Оттенок в цвет обложки",
-				"user_lyricsoffset": "Сдвиг текста (секунды)",
-				"user_framerate": "Частота кадров",
-				"user_framerate_we": "Лимит Wallpaper Engine",
-				"user_theme_0": "Весна",
-				"user_theme_1": "Лето",
-				"user_theme_2": "Осень",
-				"user_theme_3": "Зима",
-				"user_theme_4": "Любовь",
-				"user_theme_5": "Ночь",
-				"user_theme_6": "Дождь",
-				"user_theme_7": "Океан",
-				"user_theme_8": "Город",
-				"user_theme_9": "Вечеринка",
-				"user_theme_10": "Золото",
-				"user_theme_11": "Ярость"
+			"emphasis" : 
+			{
+				"index" : 3,
+				"options" : 
+				[
+					{
+						"label" : "user_emphasis_off",
+						"value" : "0"
+					},
+					{
+						"label" : "user_emphasis_normal",
+						"value" : "1"
+					},
+					{
+						"label" : "user_emphasis_strong",
+						"value" : "2"
+					}
+				],
+				"order" : 103,
+				"text" : "user_emphasis",
+				"type" : "combo",
+				"value" : "1"
 			},
-			"hu-hu": {
-				"user_language": "Képernyő nyelve",
-				"user_theme": "Téma",
-				"user_theme_auto": "Automatikus (a dalhoz illő)",
-				"user_emphasis": "Kulcsszavak kiemelése",
-				"user_emphasis_off": "Ki",
-				"user_emphasis_normal": "Normál",
-				"user_emphasis_strong": "Erős",
-				"user_effects": "Edit effektek",
-				"user_effects_calm": "Nyugodt",
-				"user_effects_edit": "Edit",
-				"user_effects_insane": "Őrült",
-				"user_covertint": "Színezés a borító színével",
-				"user_lyricsoffset": "Dalszöveg eltolása (másodperc)",
-				"user_framerate": "Képkockasebesség",
-				"user_framerate_we": "Wallpaper Engine korlátja",
-				"user_theme_0": "Tavasz",
-				"user_theme_1": "Nyár",
-				"user_theme_2": "Ősz",
-				"user_theme_3": "Tél",
-				"user_theme_4": "Szerelem",
-				"user_theme_5": "Éjszaka",
-				"user_theme_6": "Eső",
-				"user_theme_7": "Óceán",
-				"user_theme_8": "Város",
-				"user_theme_9": "Buli",
-				"user_theme_10": "Arany",
-				"user_theme_11": "Düh"
+			"framerate" : 
+			{
+				"index" : 6,
+				"options" : 
+				[
+					{
+						"label" : "60 FPS",
+						"value" : "60"
+					},
+					{
+						"label" : "120 FPS",
+						"value" : "120"
+					},
+					{
+						"label" : "30 FPS",
+						"value" : "30"
+					},
+					{
+						"label" : "user_framerate_we",
+						"value" : "0"
+					}
+				],
+				"order" : 106,
+				"text" : "user_framerate",
+				"type" : "combo",
+				"value" : "60"
 			},
-			"es-es": {
-				"user_language": "Idioma en pantalla",
-				"user_theme": "Tema",
-				"user_theme_auto": "Automático (según la canción)",
-				"user_emphasis": "Resaltar palabras clave",
-				"user_emphasis_off": "No",
-				"user_emphasis_normal": "Normal",
-				"user_emphasis_strong": "Fuerte",
-				"user_effects": "Efectos de edit",
-				"user_effects_calm": "Tranquilo",
-				"user_effects_edit": "Edit",
-				"user_effects_insane": "Extremo",
-				"user_covertint": "Teñir con el color de la portada",
-				"user_lyricsoffset": "Ajuste de la letra (segundos)",
-				"user_framerate": "Fotogramas por segundo",
-				"user_framerate_we": "Límite de Wallpaper Engine",
-				"user_theme_0": "Primavera",
-				"user_theme_1": "Verano",
-				"user_theme_2": "Otoño",
-				"user_theme_3": "Invierno",
-				"user_theme_4": "Amor",
-				"user_theme_5": "Noche",
-				"user_theme_6": "Lluvia",
-				"user_theme_7": "Océano",
-				"user_theme_8": "Ciudad",
-				"user_theme_9": "Fiesta",
-				"user_theme_10": "Oro",
-				"user_theme_11": "Furia"
+			"language" : 
+			{
+				"index" : 0,
+				"options" : 
+				[
+					{
+						"label" : "English",
+						"value" : "en"
+					},
+					{
+						"label" : "Deutsch",
+						"value" : "de"
+					},
+					{
+						"label" : "Русский",
+						"value" : "ru"
+					},
+					{
+						"label" : "Magyar",
+						"value" : "hu"
+					},
+					{
+						"label" : "Español",
+						"value" : "es"
+					},
+					{
+						"label" : "Français",
+						"value" : "fr"
+					},
+					{
+						"label" : "Italiano",
+						"value" : "it"
+					},
+					{
+						"label" : "Português",
+						"value" : "pt"
+					},
+					{
+						"label" : "Polski",
+						"value" : "pl"
+					},
+					{
+						"label" : "Türkçe",
+						"value" : "tr"
+					},
+					{
+						"label" : "Українська",
+						"value" : "uk"
+					},
+					{
+						"label" : "Nederlands",
+						"value" : "nl"
+					}
+				],
+				"order" : 100,
+				"text" : "user_language",
+				"type" : "combo",
+				"value" : "en"
 			},
-			"es-419": {
-				"user_language": "Idioma en pantalla",
-				"user_theme": "Tema",
-				"user_theme_auto": "Automático (según la canción)",
-				"user_emphasis": "Resaltar palabras clave",
-				"user_emphasis_off": "No",
-				"user_emphasis_normal": "Normal",
-				"user_emphasis_strong": "Fuerte",
-				"user_effects": "Efectos de edit",
-				"user_effects_calm": "Tranquilo",
-				"user_effects_edit": "Edit",
-				"user_effects_insane": "Extremo",
-				"user_covertint": "Teñir con el color de la portada",
-				"user_lyricsoffset": "Ajuste de la letra (segundos)",
-				"user_framerate": "Fotogramas por segundo",
-				"user_framerate_we": "Límite de Wallpaper Engine",
-				"user_theme_0": "Primavera",
-				"user_theme_1": "Verano",
-				"user_theme_2": "Otoño",
-				"user_theme_3": "Invierno",
-				"user_theme_4": "Amor",
-				"user_theme_5": "Noche",
-				"user_theme_6": "Lluvia",
-				"user_theme_7": "Océano",
-				"user_theme_8": "Ciudad",
-				"user_theme_9": "Fiesta",
-				"user_theme_10": "Oro",
-				"user_theme_11": "Furia"
+			"lyricsoffset" : 
+			{
+				"fraction" : true,
+				"index" : 5,
+				"max" : 3,
+				"min" : -3,
+				"order" : 105,
+				"precision" : 1,
+				"step" : 0.1,
+				"text" : "user_lyricsoffset",
+				"type" : "slider",
+				"value" : 0
 			},
-			"fr-fr": {
-				"user_language": "Langue à l'écran",
-				"user_theme": "Thème",
-				"user_theme_auto": "Automatique (selon la chanson)",
-				"user_emphasis": "Mettre en valeur les mots clés",
-				"user_emphasis_off": "Non",
-				"user_emphasis_normal": "Normal",
-				"user_emphasis_strong": "Fort",
-				"user_effects": "Effets d'edit",
-				"user_effects_calm": "Calme",
-				"user_effects_edit": "Edit",
-				"user_effects_insane": "Extrême",
-				"user_covertint": "Teinter avec la couleur de la pochette",
-				"user_lyricsoffset": "Décalage des paroles (secondes)",
-				"user_framerate": "Images par seconde",
-				"user_framerate_we": "Limite de Wallpaper Engine",
-				"user_theme_0": "Printemps",
-				"user_theme_1": "Été",
-				"user_theme_2": "Automne",
-				"user_theme_3": "Hiver",
-				"user_theme_4": "Amour",
-				"user_theme_5": "Nuit",
-				"user_theme_6": "Pluie",
-				"user_theme_7": "Océan",
-				"user_theme_8": "Ville",
-				"user_theme_9": "Fête",
-				"user_theme_10": "Or",
-				"user_theme_11": "Rage"
+			"schemecolor" : 
+			{
+				"order" : 7,
+				"text" : "ui_browse_properties_scheme_color",
+				"type" : "color",
+				"value" : "0 0 0"
 			},
-			"it-it": {
-				"user_language": "Lingua sullo schermo",
-				"user_theme": "Tema",
-				"user_theme_auto": "Automatico (in base al brano)",
-				"user_emphasis": "Evidenzia le parole chiave",
-				"user_emphasis_off": "No",
-				"user_emphasis_normal": "Normale",
-				"user_emphasis_strong": "Forte",
-				"user_effects": "Effetti edit",
-				"user_effects_calm": "Calmo",
-				"user_effects_edit": "Edit",
-				"user_effects_insane": "Estremo",
-				"user_covertint": "Tinta con il colore della copertina",
-				"user_lyricsoffset": "Sfasamento del testo (secondi)",
-				"user_framerate": "Fotogrammi al secondo",
-				"user_framerate_we": "Limite di Wallpaper Engine",
-				"user_theme_0": "Primavera",
-				"user_theme_1": "Estate",
-				"user_theme_2": "Autunno",
-				"user_theme_3": "Inverno",
-				"user_theme_4": "Amore",
-				"user_theme_5": "Notte",
-				"user_theme_6": "Pioggia",
-				"user_theme_7": "Oceano",
-				"user_theme_8": "Città",
-				"user_theme_9": "Festa",
-				"user_theme_10": "Oro",
-				"user_theme_11": "Furia"
-			},
-			"pt-br": {
-				"user_language": "Idioma na tela",
-				"user_theme": "Tema",
-				"user_theme_auto": "Automático (conforme a música)",
-				"user_emphasis": "Destacar palavras-chave",
-				"user_emphasis_off": "Não",
-				"user_emphasis_normal": "Normal",
-				"user_emphasis_strong": "Forte",
-				"user_effects": "Efeitos de edit",
-				"user_effects_calm": "Calmo",
-				"user_effects_edit": "Edit",
-				"user_effects_insane": "Extremo",
-				"user_covertint": "Tingir com a cor da capa",
-				"user_lyricsoffset": "Ajuste da letra (segundos)",
-				"user_framerate": "Quadros por segundo",
-				"user_framerate_we": "Limite do Wallpaper Engine",
-				"user_theme_0": "Primavera",
-				"user_theme_1": "Verão",
-				"user_theme_2": "Outono",
-				"user_theme_3": "Inverno",
-				"user_theme_4": "Amor",
-				"user_theme_5": "Noite",
-				"user_theme_6": "Chuva",
-				"user_theme_7": "Oceano",
-				"user_theme_8": "Cidade",
-				"user_theme_9": "Festa",
-				"user_theme_10": "Ouro",
-				"user_theme_11": "Fúria"
-			},
-			"pt-pt": {
-				"user_language": "Idioma na tela",
-				"user_theme": "Tema",
-				"user_theme_auto": "Automático (conforme a música)",
-				"user_emphasis": "Destacar palavras-chave",
-				"user_emphasis_off": "Não",
-				"user_emphasis_normal": "Normal",
-				"user_emphasis_strong": "Forte",
-				"user_effects": "Efeitos de edit",
-				"user_effects_calm": "Calmo",
-				"user_effects_edit": "Edit",
-				"user_effects_insane": "Extremo",
-				"user_covertint": "Tingir com a cor da capa",
-				"user_lyricsoffset": "Ajuste da letra (segundos)",
-				"user_framerate": "Quadros por segundo",
-				"user_framerate_we": "Limite do Wallpaper Engine",
-				"user_theme_0": "Primavera",
-				"user_theme_1": "Verão",
-				"user_theme_2": "Outono",
-				"user_theme_3": "Inverno",
-				"user_theme_4": "Amor",
-				"user_theme_5": "Noite",
-				"user_theme_6": "Chuva",
-				"user_theme_7": "Oceano",
-				"user_theme_8": "Cidade",
-				"user_theme_9": "Festa",
-				"user_theme_10": "Ouro",
-				"user_theme_11": "Fúria"
-			},
-			"pl-pl": {
-				"user_language": "Język na ekranie",
-				"user_theme": "Motyw",
-				"user_theme_auto": "Automatycznie (do utworu)",
-				"user_emphasis": "Wyróżniaj ważne słowa",
-				"user_emphasis_off": "Wył.",
-				"user_emphasis_normal": "Normalnie",
-				"user_emphasis_strong": "Mocno",
-				"user_effects": "Efekty edit",
-				"user_effects_calm": "Spokojne",
-				"user_effects_edit": "Edit",
-				"user_effects_insane": "Szalone",
-				"user_covertint": "Zabarwienie kolorem okładki",
-				"user_lyricsoffset": "Przesunięcie tekstu (sekundy)",
-				"user_framerate": "Klatki na sekundę",
-				"user_framerate_we": "Limit Wallpaper Engine",
-				"user_theme_0": "Wiosna",
-				"user_theme_1": "Lato",
-				"user_theme_2": "Jesień",
-				"user_theme_3": "Zima",
-				"user_theme_4": "Miłość",
-				"user_theme_5": "Noc",
-				"user_theme_6": "Deszcz",
-				"user_theme_7": "Ocean",
-				"user_theme_8": "Miasto",
-				"user_theme_9": "Impreza",
-				"user_theme_10": "Złoto",
-				"user_theme_11": "Furia"
-			},
-			"tr-tr": {
-				"user_language": "Ekran dili",
-				"user_theme": "Tema",
-				"user_theme_auto": "Otomatik (şarkıya göre)",
-				"user_emphasis": "Önemli kelimeleri vurgula",
-				"user_emphasis_off": "Kapalı",
-				"user_emphasis_normal": "Normal",
-				"user_emphasis_strong": "Güçlü",
-				"user_effects": "Edit efektleri",
-				"user_effects_calm": "Sakin",
-				"user_effects_edit": "Edit",
-				"user_effects_insane": "Çılgın",
-				"user_covertint": "Kapak rengiyle renklendir",
-				"user_lyricsoffset": "Söz zamanlaması (saniye)",
-				"user_framerate": "Kare hızı",
-				"user_framerate_we": "Wallpaper Engine sınırı",
-				"user_theme_0": "İlkbahar",
-				"user_theme_1": "Yaz",
-				"user_theme_2": "Sonbahar",
-				"user_theme_3": "Kış",
-				"user_theme_4": "Aşk",
-				"user_theme_5": "Gece",
-				"user_theme_6": "Yağmur",
-				"user_theme_7": "Okyanus",
-				"user_theme_8": "Şehir",
-				"user_theme_9": "Parti",
-				"user_theme_10": "Altın",
-				"user_theme_11": "Öfke"
-			},
-			"uk-ua": {
-				"user_language": "Мова на екрані",
-				"user_theme": "Тема",
-				"user_theme_auto": "Автоматично (під пісню)",
-				"user_emphasis": "Виділяти ключові слова",
-				"user_emphasis_off": "Вимк.",
-				"user_emphasis_normal": "Звичайно",
-				"user_emphasis_strong": "Сильно",
-				"user_effects": "Ефекти едиту",
-				"user_effects_calm": "Спокійно",
-				"user_effects_edit": "Едит",
-				"user_effects_insane": "Шалено",
-				"user_covertint": "Відтінок у колір обкладинки",
-				"user_lyricsoffset": "Зсув тексту (секунди)",
-				"user_framerate": "Частота кадрів",
-				"user_framerate_we": "Ліміт Wallpaper Engine",
-				"user_theme_0": "Весна",
-				"user_theme_1": "Літо",
-				"user_theme_2": "Осінь",
-				"user_theme_3": "Зима",
-				"user_theme_4": "Кохання",
-				"user_theme_5": "Ніч",
-				"user_theme_6": "Дощ",
-				"user_theme_7": "Океан",
-				"user_theme_8": "Місто",
-				"user_theme_9": "Вечірка",
-				"user_theme_10": "Золото",
-				"user_theme_11": "Лють"
-			},
-			"nl-nl": {
-				"user_language": "Taal op het scherm",
-				"user_theme": "Thema",
-				"user_theme_auto": "Automatisch (past bij het nummer)",
-				"user_emphasis": "Belangrijke woorden benadrukken",
-				"user_emphasis_off": "Uit",
-				"user_emphasis_normal": "Normaal",
-				"user_emphasis_strong": "Sterk",
-				"user_effects": "Edit-effecten",
-				"user_effects_calm": "Rustig",
-				"user_effects_edit": "Edit",
-				"user_effects_insane": "Extreem",
-				"user_covertint": "Tinten met de hoeskleur",
-				"user_lyricsoffset": "Timing van de tekst (seconden)",
-				"user_framerate": "Beeldsnelheid",
-				"user_framerate_we": "Limiet van Wallpaper Engine",
-				"user_theme_0": "Lente",
-				"user_theme_1": "Zomer",
-				"user_theme_2": "Herfst",
-				"user_theme_3": "Winter",
-				"user_theme_4": "Liefde",
-				"user_theme_5": "Nacht",
-				"user_theme_6": "Regen",
-				"user_theme_7": "Oceaan",
-				"user_theme_8": "Stad",
-				"user_theme_9": "Feest",
-				"user_theme_10": "Goud",
-				"user_theme_11": "Woede"
+			"theme" : 
+			{
+				"index" : 1,
+				"options" : 
+				[
+					{
+						"label" : "user_theme_auto",
+						"value" : "auto"
+					},
+					{
+						"label" : "user_theme_4",
+						"value" : "4"
+					},
+					{
+						"label" : "user_theme_5",
+						"value" : "5"
+					},
+					{
+						"label" : "user_theme_6",
+						"value" : "6"
+					},
+					{
+						"label" : "user_theme_7",
+						"value" : "7"
+					},
+					{
+						"label" : "user_theme_8",
+						"value" : "8"
+					},
+					{
+						"label" : "user_theme_9",
+						"value" : "9"
+					},
+					{
+						"label" : "user_theme_10",
+						"value" : "10"
+					},
+					{
+						"label" : "user_theme_11",
+						"value" : "11"
+					},
+					{
+						"label" : "user_theme_0",
+						"value" : "0"
+					},
+					{
+						"label" : "user_theme_1",
+						"value" : "1"
+					},
+					{
+						"label" : "user_theme_2",
+						"value" : "2"
+					},
+					{
+						"label" : "user_theme_3",
+						"value" : "3"
+					}
+				],
+				"order" : 101,
+				"text" : "user_theme",
+				"type" : "combo",
+				"value" : "auto"
 			}
-		}
+		},
+		"supportsaudioprocessing" : true
 	},
-	"preview": "preview.jpg",
-	"ratingsex": "none",
-	"ratingviolence": "none",
-	"tags": [
-		"Music"
-	],
-	"title": "Four Seasons Lyrics",
-	"type": "web",
-	"version": 1,
-	"workshopid": "3866905630",
-	"workshopurl": "steam://url/CommunityFilePage/3866905630"
+	"preview" : "preview.jpg",
+	"ratingsex" : "none",
+	"ratingviolence" : "none",
+	"tags" : [ "Music" ],
+	"title" : "Four Seasons Lyrics",
+	"type" : "web",
+	"version" : 2,
+	"visibility" : "public",
+	"workshopid" : "3866905630",
+	"workshopurl" : "steam://url/CommunityFilePage/3866905630"
 }
