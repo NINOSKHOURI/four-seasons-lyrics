@@ -1,6 +1,6 @@
 {
 	"contentrating" : "Everyone",
-	"description" : "Turns the song you are playing into a live edit. Words slam in one by one, the key word hits huge right inside the line, and a camera flies from line to line. The picture shows what is being sung: eyes, fire, moon, city, money and many more. Upcoming words are already visible, so you can sing along. Pause brakes everything like a tape. Works with Spotify and any player that shows up in the Windows media overlay. Menus in 12 languages.",
+	"description" : "Turns the song you are playing into a live edit. Words slam in one by one, the key word hits huge right inside the line, and a camera flies from line to line. The picture shows what is being sung: eyes, fire, moon, city, money and many more. Upcoming words are already visible, so you can sing along. Words, cuts and camera hits land on the beat. Pause turns the picture into a blurred photo with a big glass pause sign. Works with Spotify and any player that shows up in the Windows media overlay. Menus in 14 languages.",
 	"file" : "index.html",
 	"general" : 
 	{
@@ -726,7 +726,7 @@
 			"brightness" : 
 			{
 				"fraction" : false,
-				"index" : 8,
+				"index" : 13,
 				"max" : 130,
 				"min" : 30,
 				"order" : 113,
@@ -738,7 +738,7 @@
 			},
 			"covertint" : 
 			{
-				"index" : 4,
+				"index" : 9,
 				"order" : 109,
 				"text" : "user_covertint",
 				"type" : "bool",
@@ -746,7 +746,7 @@
 			},
 			"effects" : 
 			{
-				"index" : 2,
+				"index" : 7,
 				"options" : 
 				[
 					{
@@ -769,7 +769,7 @@
 			},
 			"emphasis" : 
 			{
-				"index" : 3,
+				"index" : 8,
 				"options" : 
 				[
 					{
@@ -792,7 +792,7 @@
 			},
 			"flashes" : 
 			{
-				"index" : 9,
+				"index" : 14,
 				"order" : 114,
 				"text" : "user_flashes",
 				"type" : "bool",
@@ -800,7 +800,7 @@
 			},
 			"framerate" : 
 			{
-				"index" : 6,
+				"index" : 11,
 				"options" : 
 				[
 					{
@@ -827,7 +827,7 @@
 			},
 			"idle" : 
 			{
-				"index" : 15,
+				"index" : 5,
 				"options" : 
 				[
 					{
@@ -875,7 +875,7 @@
 			"idleimage" : 
 			{
 				"condition" : "idle.value == 'own'",
-				"index" : 16,
+				"index" : 6,
 				"order" : 106,
 				"text" : "user_idleimage",
 				"type" : "file",
@@ -943,7 +943,7 @@
 			"lyricsoffset" : 
 			{
 				"fraction" : true,
-				"index" : 5,
+				"index" : 10,
 				"max" : 3,
 				"min" : -3,
 				"order" : 110,
@@ -955,7 +955,7 @@
 			},
 			"particles" : 
 			{
-				"index" : 10,
+				"index" : 15,
 				"order" : 115,
 				"text" : "user_particles",
 				"type" : "bool",
@@ -970,7 +970,7 @@
 			},
 			"songinfo" : 
 			{
-				"index" : 11,
+				"index" : 16,
 				"order" : 116,
 				"text" : "user_songinfo",
 				"type" : "bool",
@@ -978,7 +978,7 @@
 			},
 			"summary" : 
 			{
-				"index" : 14,
+				"index" : 3,
 				"order" : 103,
 				"text" : "user_summary",
 				"type" : "bool",
@@ -987,7 +987,7 @@
 			"textsize" : 
 			{
 				"fraction" : false,
-				"index" : 7,
+				"index" : 12,
 				"max" : 120,
 				"min" : 60,
 				"order" : 112,
@@ -999,7 +999,7 @@
 			},
 			"theme" : 
 			{
-				"index" : 1,
+				"index" : 4,
 				"options" : 
 				[
 					{
@@ -1062,7 +1062,7 @@
 			},
 			"translation" : 
 			{
-				"index" : 12,
+				"index" : 1,
 				"options" : 
 				[
 					{
@@ -1125,7 +1125,7 @@
 			},
 			"transmail" : 
 			{
-				"index" : 13,
+				"index" : 2,
 				"order" : 102,
 				"text" : "user_transmail",
 				"type" : "textinput",
@@ -1140,7 +1140,7 @@
 	"tags" : [ "Music" ],
 	"title" : "Four Seasons Lyrics",
 	"type" : "web",
-	"version" : 3,
+	"version" : 4,
 	"visibility" : "public",
 	"workshopid" : "3866905630",
 	"workshopurl" : "steam://url/CommunityFilePage/3866905630"
