@@ -8,6 +8,8 @@
 		{
 			"de-de" : 
 			{
+				"user_accent" : "Eigene Farbe (Schwarz = automatisch)",
+				"user_brightness" : "Helligkeit des Hintergrunds (%)",
 				"user_covertint" : "Mit Coverfarbe tönen",
 				"user_effects" : "Edit-Effekte",
 				"user_effects_calm" : "Ruhig",
@@ -17,10 +19,26 @@
 				"user_emphasis_normal" : "Normal",
 				"user_emphasis_off" : "Aus",
 				"user_emphasis_strong" : "Stark",
+				"user_flashes" : "Lichtblitze",
 				"user_framerate" : "Bildrate",
 				"user_framerate_we" : "Limit von Wallpaper Engine",
+				"user_idle" : "Hintergrund, wenn kein Song läuft",
+				"user_idle_black" : "Nur schwarz",
+				"user_idle_clouds" : "Über den Wolken",
+				"user_idle_dark" : "Dunkel und ruhig",
+				"user_idle_earth" : "Erde aus dem All",
+				"user_idle_mountains" : "Berge bei Nacht",
+				"user_idle_own" : "Eigenes Bild",
+				"user_idle_sea" : "Meer bei Nacht",
+				"user_idle_space" : "Schwarzes Loch",
+				"user_idle_wolf" : "Wolf und Mond",
+				"user_idleimage" : "Eigenes Bild (Datei wählen)",
 				"user_language" : "Sprache auf dem Bildschirm",
 				"user_lyricsoffset" : "Songtext verschieben (Sekunden)",
+				"user_particles" : "Partikel",
+				"user_songinfo" : "Songtitel und Cover zeigen",
+				"user_summary" : "Zeigen, worum es im Song geht",
+				"user_textsize" : "Textgröße (%)",
 				"user_theme" : "Thema",
 				"user_theme_0" : "Frühling",
 				"user_theme_1" : "Sommer",
@@ -34,10 +52,15 @@
 				"user_theme_7" : "Ozean",
 				"user_theme_8" : "Großstadt",
 				"user_theme_9" : "Party",
-				"user_theme_auto" : "Automatisch (passend zum Song)"
+				"user_theme_auto" : "Automatisch (passend zum Song)",
+				"user_translation" : "Live-Übersetzung (über MyMemory)",
+				"user_translation_off" : "Aus",
+				"user_transmail" : "Deine E-Mail für MyMemory (optional, höheres Tageslimit)"
 			},
 			"en-us" : 
 			{
+				"user_accent" : "Own colour (black = automatic)",
+				"user_brightness" : "Background brightness (%)",
 				"user_covertint" : "Tint with cover colour",
 				"user_effects" : "Edit effects",
 				"user_effects_calm" : "Calm",
@@ -47,10 +70,26 @@
 				"user_emphasis_normal" : "Normal",
 				"user_emphasis_off" : "Off",
 				"user_emphasis_strong" : "Strong",
+				"user_flashes" : "Flashes",
 				"user_framerate" : "Frame rate",
 				"user_framerate_we" : "Limit of Wallpaper Engine",
+				"user_idle" : "Background while no song is playing",
+				"user_idle_black" : "Plain black",
+				"user_idle_clouds" : "Above the clouds",
+				"user_idle_dark" : "Dark and calm",
+				"user_idle_earth" : "Earth from space",
+				"user_idle_mountains" : "Mountains at night",
+				"user_idle_own" : "Own picture",
+				"user_idle_sea" : "Sea at night",
+				"user_idle_space" : "Black hole",
+				"user_idle_wolf" : "Wolf and moon",
+				"user_idleimage" : "Own picture (choose a file)",
 				"user_language" : "Language on screen",
 				"user_lyricsoffset" : "Lyrics timing (seconds)",
+				"user_particles" : "Particles",
+				"user_songinfo" : "Show song title and cover",
+				"user_summary" : "Show what the song is about",
+				"user_textsize" : "Text size (%)",
 				"user_theme" : "Theme",
 				"user_theme_0" : "Spring",
 				"user_theme_1" : "Summer",
@@ -64,10 +103,15 @@
 				"user_theme_7" : "Ocean",
 				"user_theme_8" : "City",
 				"user_theme_9" : "Party",
-				"user_theme_auto" : "Automatic (matches the song)"
+				"user_theme_auto" : "Automatic (matches the song)",
+				"user_translation" : "Live translation (via MyMemory)",
+				"user_translation_off" : "Off",
+				"user_transmail" : "Your e-mail for MyMemory (optional, higher daily limit)"
 			},
 			"es-419" : 
 			{
+				"user_accent" : "Color propio (negro = automático)",
+				"user_brightness" : "Brillo del fondo (%)",
 				"user_covertint" : "Teñir con el color de la portada",
 				"user_effects" : "Efectos de edit",
 				"user_effects_calm" : "Tranquilo",
@@ -77,10 +121,26 @@
 				"user_emphasis_normal" : "Normal",
 				"user_emphasis_off" : "No",
 				"user_emphasis_strong" : "Fuerte",
+				"user_flashes" : "Destellos",
 				"user_framerate" : "Fotogramas por segundo",
 				"user_framerate_we" : "Límite de Wallpaper Engine",
+				"user_idle" : "Fondo cuando no suena ninguna canción",
+				"user_idle_black" : "Solo negro",
+				"user_idle_clouds" : "Sobre las nubes",
+				"user_idle_dark" : "Oscuro y tranquilo",
+				"user_idle_earth" : "La Tierra desde el espacio",
+				"user_idle_mountains" : "Montañas de noche",
+				"user_idle_own" : "Imagen propia",
+				"user_idle_sea" : "Mar de noche",
+				"user_idle_space" : "Agujero negro",
+				"user_idle_wolf" : "Lobo y luna",
+				"user_idleimage" : "Imagen propia (elegir archivo)",
 				"user_language" : "Idioma en pantalla",
 				"user_lyricsoffset" : "Ajuste de la letra (segundos)",
+				"user_particles" : "Partículas",
+				"user_songinfo" : "Mostrar título y portada",
+				"user_summary" : "Mostrar de qué trata la canción",
+				"user_textsize" : "Tamaño del texto (%)",
 				"user_theme" : "Tema",
 				"user_theme_0" : "Primavera",
 				"user_theme_1" : "Verano",
@@ -94,10 +154,15 @@
 				"user_theme_7" : "Océano",
 				"user_theme_8" : "Ciudad",
 				"user_theme_9" : "Fiesta",
-				"user_theme_auto" : "Automático (según la canción)"
+				"user_theme_auto" : "Automático (según la canción)",
+				"user_translation" : "Traducción en vivo (con MyMemory)",
+				"user_translation_off" : "No",
+				"user_transmail" : "Tu correo para MyMemory (opcional, más límite diario)"
 			},
 			"es-es" : 
 			{
+				"user_accent" : "Color propio (negro = automático)",
+				"user_brightness" : "Brillo del fondo (%)",
 				"user_covertint" : "Teñir con el color de la portada",
 				"user_effects" : "Efectos de edit",
 				"user_effects_calm" : "Tranquilo",
@@ -107,10 +172,26 @@
 				"user_emphasis_normal" : "Normal",
 				"user_emphasis_off" : "No",
 				"user_emphasis_strong" : "Fuerte",
+				"user_flashes" : "Destellos",
 				"user_framerate" : "Fotogramas por segundo",
 				"user_framerate_we" : "Límite de Wallpaper Engine",
+				"user_idle" : "Fondo cuando no suena ninguna canción",
+				"user_idle_black" : "Solo negro",
+				"user_idle_clouds" : "Sobre las nubes",
+				"user_idle_dark" : "Oscuro y tranquilo",
+				"user_idle_earth" : "La Tierra desde el espacio",
+				"user_idle_mountains" : "Montañas de noche",
+				"user_idle_own" : "Imagen propia",
+				"user_idle_sea" : "Mar de noche",
+				"user_idle_space" : "Agujero negro",
+				"user_idle_wolf" : "Lobo y luna",
+				"user_idleimage" : "Imagen propia (elegir archivo)",
 				"user_language" : "Idioma en pantalla",
 				"user_lyricsoffset" : "Ajuste de la letra (segundos)",
+				"user_particles" : "Partículas",
+				"user_songinfo" : "Mostrar título y portada",
+				"user_summary" : "Mostrar de qué trata la canción",
+				"user_textsize" : "Tamaño del texto (%)",
 				"user_theme" : "Tema",
 				"user_theme_0" : "Primavera",
 				"user_theme_1" : "Verano",
@@ -124,10 +205,15 @@
 				"user_theme_7" : "Océano",
 				"user_theme_8" : "Ciudad",
 				"user_theme_9" : "Fiesta",
-				"user_theme_auto" : "Automático (según la canción)"
+				"user_theme_auto" : "Automático (según la canción)",
+				"user_translation" : "Traducción en vivo (con MyMemory)",
+				"user_translation_off" : "No",
+				"user_transmail" : "Tu correo para MyMemory (opcional, más límite diario)"
 			},
 			"fr-fr" : 
 			{
+				"user_accent" : "Couleur personnelle (noir = automatique)",
+				"user_brightness" : "Luminosité du fond (%)",
 				"user_covertint" : "Teinter avec la couleur de la pochette",
 				"user_effects" : "Effets d'edit",
 				"user_effects_calm" : "Calme",
@@ -137,10 +223,26 @@
 				"user_emphasis_normal" : "Normal",
 				"user_emphasis_off" : "Non",
 				"user_emphasis_strong" : "Fort",
+				"user_flashes" : "Flashs",
 				"user_framerate" : "Images par seconde",
 				"user_framerate_we" : "Limite de Wallpaper Engine",
+				"user_idle" : "Fond quand aucune chanson ne joue",
+				"user_idle_black" : "Noir uni",
+				"user_idle_clouds" : "Au-dessus des nuages",
+				"user_idle_dark" : "Sombre et calme",
+				"user_idle_earth" : "La Terre vue de l’espace",
+				"user_idle_mountains" : "Montagnes la nuit",
+				"user_idle_own" : "Image personnelle",
+				"user_idle_sea" : "Mer la nuit",
+				"user_idle_space" : "Trou noir",
+				"user_idle_wolf" : "Loup et lune",
+				"user_idleimage" : "Image personnelle (choisir un fichier)",
 				"user_language" : "Langue à l'écran",
 				"user_lyricsoffset" : "Décalage des paroles (secondes)",
+				"user_particles" : "Particules",
+				"user_songinfo" : "Afficher le titre et la pochette",
+				"user_summary" : "Montrer de quoi parle la chanson",
+				"user_textsize" : "Taille du texte (%)",
 				"user_theme" : "Thème",
 				"user_theme_0" : "Printemps",
 				"user_theme_1" : "Été",
@@ -154,10 +256,15 @@
 				"user_theme_7" : "Océan",
 				"user_theme_8" : "Ville",
 				"user_theme_9" : "Fête",
-				"user_theme_auto" : "Automatique (selon la chanson)"
+				"user_theme_auto" : "Automatique (selon la chanson)",
+				"user_translation" : "Traduction en direct (via MyMemory)",
+				"user_translation_off" : "Non",
+				"user_transmail" : "Ton e-mail pour MyMemory (facultatif, limite plus haute)"
 			},
 			"hu-hu" : 
 			{
+				"user_accent" : "Saját szín (fekete = automatikus)",
+				"user_brightness" : "Háttér fényereje (%)",
 				"user_covertint" : "Színezés a borító színével",
 				"user_effects" : "Edit effektek",
 				"user_effects_calm" : "Nyugodt",
@@ -167,10 +274,26 @@
 				"user_emphasis_normal" : "Normál",
 				"user_emphasis_off" : "Ki",
 				"user_emphasis_strong" : "Erős",
+				"user_flashes" : "Villanások",
 				"user_framerate" : "Képkockasebesség",
 				"user_framerate_we" : "Wallpaper Engine korlátja",
+				"user_idle" : "Háttér, amikor nem szól zene",
+				"user_idle_black" : "Csak fekete",
+				"user_idle_clouds" : "A felhők felett",
+				"user_idle_dark" : "Sötét és nyugodt",
+				"user_idle_earth" : "A Föld az űrből",
+				"user_idle_mountains" : "Hegyek éjjel",
+				"user_idle_own" : "Saját kép",
+				"user_idle_sea" : "Tenger éjjel",
+				"user_idle_space" : "Fekete lyuk",
+				"user_idle_wolf" : "Farkas és hold",
+				"user_idleimage" : "Saját kép (fájl kiválasztása)",
 				"user_language" : "Képernyő nyelve",
 				"user_lyricsoffset" : "Dalszöveg eltolása (másodperc)",
+				"user_particles" : "Részecskék",
+				"user_songinfo" : "Dalcím és borító mutatása",
+				"user_summary" : "Mutassa, miről szól a dal",
+				"user_textsize" : "Szövegméret (%)",
 				"user_theme" : "Téma",
 				"user_theme_0" : "Tavasz",
 				"user_theme_1" : "Nyár",
@@ -184,10 +307,15 @@
 				"user_theme_7" : "Óceán",
 				"user_theme_8" : "Város",
 				"user_theme_9" : "Buli",
-				"user_theme_auto" : "Automatikus (a dalhoz illő)"
+				"user_theme_auto" : "Automatikus (a dalhoz illő)",
+				"user_translation" : "Élő fordítás (MyMemory)",
+				"user_translation_off" : "Ki",
+				"user_transmail" : "E-mail címed a MyMemoryhoz (nem kötelező, nagyobb napi keret)"
 			},
 			"it-it" : 
 			{
+				"user_accent" : "Colore personale (nero = automatico)",
+				"user_brightness" : "Luminosità dello sfondo (%)",
 				"user_covertint" : "Tinta con il colore della copertina",
 				"user_effects" : "Effetti edit",
 				"user_effects_calm" : "Calmo",
@@ -197,10 +325,26 @@
 				"user_emphasis_normal" : "Normale",
 				"user_emphasis_off" : "No",
 				"user_emphasis_strong" : "Forte",
+				"user_flashes" : "Lampi",
 				"user_framerate" : "Fotogrammi al secondo",
 				"user_framerate_we" : "Limite di Wallpaper Engine",
+				"user_idle" : "Sfondo quando non c’è musica",
+				"user_idle_black" : "Solo nero",
+				"user_idle_clouds" : "Sopra le nuvole",
+				"user_idle_dark" : "Scuro e tranquillo",
+				"user_idle_earth" : "La Terra dallo spazio",
+				"user_idle_mountains" : "Montagne di notte",
+				"user_idle_own" : "Immagine personale",
+				"user_idle_sea" : "Mare di notte",
+				"user_idle_space" : "Buco nero",
+				"user_idle_wolf" : "Lupo e luna",
+				"user_idleimage" : "Immagine personale (scegli file)",
 				"user_language" : "Lingua sullo schermo",
 				"user_lyricsoffset" : "Sfasamento del testo (secondi)",
+				"user_particles" : "Particelle",
+				"user_songinfo" : "Mostra titolo e copertina",
+				"user_summary" : "Mostra di cosa parla la canzone",
+				"user_textsize" : "Dimensione del testo (%)",
 				"user_theme" : "Tema",
 				"user_theme_0" : "Primavera",
 				"user_theme_1" : "Estate",
@@ -214,10 +358,15 @@
 				"user_theme_7" : "Oceano",
 				"user_theme_8" : "Città",
 				"user_theme_9" : "Festa",
-				"user_theme_auto" : "Automatico (in base al brano)"
+				"user_theme_auto" : "Automatico (in base al brano)",
+				"user_translation" : "Traduzione dal vivo (con MyMemory)",
+				"user_translation_off" : "No",
+				"user_transmail" : "La tua e-mail per MyMemory (facoltativa, limite più alto)"
 			},
 			"nl-nl" : 
 			{
+				"user_accent" : "Eigen kleur (zwart = automatisch)",
+				"user_brightness" : "Helderheid van de achtergrond (%)",
 				"user_covertint" : "Tinten met de hoeskleur",
 				"user_effects" : "Edit-effecten",
 				"user_effects_calm" : "Rustig",
@@ -227,10 +376,26 @@
 				"user_emphasis_normal" : "Normaal",
 				"user_emphasis_off" : "Uit",
 				"user_emphasis_strong" : "Sterk",
+				"user_flashes" : "Lichtflitsen",
 				"user_framerate" : "Beeldsnelheid",
 				"user_framerate_we" : "Limiet van Wallpaper Engine",
+				"user_idle" : "Achtergrond als er geen nummer speelt",
+				"user_idle_black" : "Alleen zwart",
+				"user_idle_clouds" : "Boven de wolken",
+				"user_idle_dark" : "Donker en rustig",
+				"user_idle_earth" : "De aarde vanuit de ruimte",
+				"user_idle_mountains" : "Bergen bij nacht",
+				"user_idle_own" : "Eigen afbeelding",
+				"user_idle_sea" : "Zee bij nacht",
+				"user_idle_space" : "Zwart gat",
+				"user_idle_wolf" : "Wolf en maan",
+				"user_idleimage" : "Eigen afbeelding (bestand kiezen)",
 				"user_language" : "Taal op het scherm",
 				"user_lyricsoffset" : "Timing van de tekst (seconden)",
+				"user_particles" : "Deeltjes",
+				"user_songinfo" : "Titel en hoes tonen",
+				"user_summary" : "Tonen waar het nummer over gaat",
+				"user_textsize" : "Tekstgrootte (%)",
 				"user_theme" : "Thema",
 				"user_theme_0" : "Lente",
 				"user_theme_1" : "Zomer",
@@ -244,10 +409,15 @@
 				"user_theme_7" : "Oceaan",
 				"user_theme_8" : "Stad",
 				"user_theme_9" : "Feest",
-				"user_theme_auto" : "Automatisch (past bij het nummer)"
+				"user_theme_auto" : "Automatisch (past bij het nummer)",
+				"user_translation" : "Live vertaling (via MyMemory)",
+				"user_translation_off" : "Uit",
+				"user_transmail" : "Je e-mail voor MyMemory (optioneel, hogere daglimiet)"
 			},
 			"pl-pl" : 
 			{
+				"user_accent" : "Własny kolor (czarny = automatycznie)",
+				"user_brightness" : "Jasność tła (%)",
 				"user_covertint" : "Zabarwienie kolorem okładki",
 				"user_effects" : "Efekty edit",
 				"user_effects_calm" : "Spokojne",
@@ -257,10 +427,26 @@
 				"user_emphasis_normal" : "Normalnie",
 				"user_emphasis_off" : "Wył.",
 				"user_emphasis_strong" : "Mocno",
+				"user_flashes" : "Błyski",
 				"user_framerate" : "Klatki na sekundę",
 				"user_framerate_we" : "Limit Wallpaper Engine",
+				"user_idle" : "Tło, gdy nic nie gra",
+				"user_idle_black" : "Sama czerń",
+				"user_idle_clouds" : "Ponad chmurami",
+				"user_idle_dark" : "Ciemne i spokojne",
+				"user_idle_earth" : "Ziemia z kosmosu",
+				"user_idle_mountains" : "Góry nocą",
+				"user_idle_own" : "Własny obraz",
+				"user_idle_sea" : "Morze nocą",
+				"user_idle_space" : "Czarna dziura",
+				"user_idle_wolf" : "Wilk i księżyc",
+				"user_idleimage" : "Własny obraz (wybierz plik)",
 				"user_language" : "Język na ekranie",
 				"user_lyricsoffset" : "Przesunięcie tekstu (sekundy)",
+				"user_particles" : "Cząsteczki",
+				"user_songinfo" : "Pokaż tytuł i okładkę",
+				"user_summary" : "Pokaż, o czym jest piosenka",
+				"user_textsize" : "Rozmiar tekstu (%)",
 				"user_theme" : "Motyw",
 				"user_theme_0" : "Wiosna",
 				"user_theme_1" : "Lato",
@@ -274,10 +460,15 @@
 				"user_theme_7" : "Ocean",
 				"user_theme_8" : "Miasto",
 				"user_theme_9" : "Impreza",
-				"user_theme_auto" : "Automatycznie (do utworu)"
+				"user_theme_auto" : "Automatycznie (do utworu)",
+				"user_translation" : "Tłumaczenie na żywo (MyMemory)",
+				"user_translation_off" : "Wył.",
+				"user_transmail" : "Twój e-mail dla MyMemory (opcjonalnie, wyższy limit)"
 			},
 			"pt-br" : 
 			{
+				"user_accent" : "Cor própria (preto = automático)",
+				"user_brightness" : "Brilho do fundo (%)",
 				"user_covertint" : "Tingir com a cor da capa",
 				"user_effects" : "Efeitos de edit",
 				"user_effects_calm" : "Calmo",
@@ -287,10 +478,26 @@
 				"user_emphasis_normal" : "Normal",
 				"user_emphasis_off" : "Não",
 				"user_emphasis_strong" : "Forte",
+				"user_flashes" : "Flashes",
 				"user_framerate" : "Quadros por segundo",
 				"user_framerate_we" : "Limite do Wallpaper Engine",
+				"user_idle" : "Fundo quando nenhuma música toca",
+				"user_idle_black" : "Só preto",
+				"user_idle_clouds" : "Acima das nuvens",
+				"user_idle_dark" : "Escuro e calmo",
+				"user_idle_earth" : "A Terra vista do espaço",
+				"user_idle_mountains" : "Montanhas à noite",
+				"user_idle_own" : "Imagem própria",
+				"user_idle_sea" : "Mar à noite",
+				"user_idle_space" : "Buraco negro",
+				"user_idle_wolf" : "Lobo e lua",
+				"user_idleimage" : "Imagem própria (escolher arquivo)",
 				"user_language" : "Idioma na tela",
 				"user_lyricsoffset" : "Ajuste da letra (segundos)",
+				"user_particles" : "Partículas",
+				"user_songinfo" : "Mostrar título e capa",
+				"user_summary" : "Mostrar do que fala a música",
+				"user_textsize" : "Tamanho do texto (%)",
 				"user_theme" : "Tema",
 				"user_theme_0" : "Primavera",
 				"user_theme_1" : "Verão",
@@ -304,10 +511,15 @@
 				"user_theme_7" : "Oceano",
 				"user_theme_8" : "Cidade",
 				"user_theme_9" : "Festa",
-				"user_theme_auto" : "Automático (conforme a música)"
+				"user_theme_auto" : "Automático (conforme a música)",
+				"user_translation" : "Tradução ao vivo (via MyMemory)",
+				"user_translation_off" : "Não",
+				"user_transmail" : "Seu e-mail para o MyMemory (opcional, limite maior)"
 			},
 			"pt-pt" : 
 			{
+				"user_accent" : "Cor própria (preto = automático)",
+				"user_brightness" : "Brilho do fundo (%)",
 				"user_covertint" : "Tingir com a cor da capa",
 				"user_effects" : "Efeitos de edit",
 				"user_effects_calm" : "Calmo",
@@ -317,10 +529,26 @@
 				"user_emphasis_normal" : "Normal",
 				"user_emphasis_off" : "Não",
 				"user_emphasis_strong" : "Forte",
+				"user_flashes" : "Flashes",
 				"user_framerate" : "Quadros por segundo",
 				"user_framerate_we" : "Limite do Wallpaper Engine",
+				"user_idle" : "Fundo quando nenhuma música toca",
+				"user_idle_black" : "Só preto",
+				"user_idle_clouds" : "Acima das nuvens",
+				"user_idle_dark" : "Escuro e calmo",
+				"user_idle_earth" : "A Terra vista do espaço",
+				"user_idle_mountains" : "Montanhas à noite",
+				"user_idle_own" : "Imagem própria",
+				"user_idle_sea" : "Mar à noite",
+				"user_idle_space" : "Buraco negro",
+				"user_idle_wolf" : "Lobo e lua",
+				"user_idleimage" : "Imagem própria (escolher arquivo)",
 				"user_language" : "Idioma na tela",
 				"user_lyricsoffset" : "Ajuste da letra (segundos)",
+				"user_particles" : "Partículas",
+				"user_songinfo" : "Mostrar título e capa",
+				"user_summary" : "Mostrar do que fala a música",
+				"user_textsize" : "Tamanho do texto (%)",
 				"user_theme" : "Tema",
 				"user_theme_0" : "Primavera",
 				"user_theme_1" : "Verão",
@@ -334,10 +562,15 @@
 				"user_theme_7" : "Oceano",
 				"user_theme_8" : "Cidade",
 				"user_theme_9" : "Festa",
-				"user_theme_auto" : "Automático (conforme a música)"
+				"user_theme_auto" : "Automático (conforme a música)",
+				"user_translation" : "Tradução ao vivo (via MyMemory)",
+				"user_translation_off" : "Não",
+				"user_transmail" : "Seu e-mail para o MyMemory (opcional, limite maior)"
 			},
 			"ru-ru" : 
 			{
+				"user_accent" : "Свой цвет (чёрный = автоматически)",
+				"user_brightness" : "Яркость фона (%)",
 				"user_covertint" : "Оттенок в цвет обложки",
 				"user_effects" : "Эффекты эдита",
 				"user_effects_calm" : "Спокойно",
@@ -347,10 +580,26 @@
 				"user_emphasis_normal" : "Обычно",
 				"user_emphasis_off" : "Выкл.",
 				"user_emphasis_strong" : "Сильно",
+				"user_flashes" : "Вспышки",
 				"user_framerate" : "Частота кадров",
 				"user_framerate_we" : "Лимит Wallpaper Engine",
+				"user_idle" : "Фон, когда музыка не играет",
+				"user_idle_black" : "Просто чёрный",
+				"user_idle_clouds" : "Над облаками",
+				"user_idle_dark" : "Тёмный и спокойный",
+				"user_idle_earth" : "Земля из космоса",
+				"user_idle_mountains" : "Горы ночью",
+				"user_idle_own" : "Своя картинка",
+				"user_idle_sea" : "Море ночью",
+				"user_idle_space" : "Чёрная дыра",
+				"user_idle_wolf" : "Волк и луна",
+				"user_idleimage" : "Своя картинка (выбрать файл)",
 				"user_language" : "Язык на экране",
 				"user_lyricsoffset" : "Сдвиг текста (секунды)",
+				"user_particles" : "Частицы",
+				"user_songinfo" : "Показывать название и обложку",
+				"user_summary" : "Показывать, о чём песня",
+				"user_textsize" : "Размер текста (%)",
 				"user_theme" : "Тема",
 				"user_theme_0" : "Весна",
 				"user_theme_1" : "Лето",
@@ -364,10 +613,15 @@
 				"user_theme_7" : "Океан",
 				"user_theme_8" : "Город",
 				"user_theme_9" : "Вечеринка",
-				"user_theme_auto" : "Автоматически (под песню)"
+				"user_theme_auto" : "Автоматически (под песню)",
+				"user_translation" : "Живой перевод (через MyMemory)",
+				"user_translation_off" : "Выкл.",
+				"user_transmail" : "Ваш e-mail для MyMemory (необязательно, выше дневной лимит)"
 			},
 			"tr-tr" : 
 			{
+				"user_accent" : "Kendi rengin (siyah = otomatik)",
+				"user_brightness" : "Arka plan parlaklığı (%)",
 				"user_covertint" : "Kapak rengiyle renklendir",
 				"user_effects" : "Edit efektleri",
 				"user_effects_calm" : "Sakin",
@@ -377,10 +631,26 @@
 				"user_emphasis_normal" : "Normal",
 				"user_emphasis_off" : "Kapalı",
 				"user_emphasis_strong" : "Güçlü",
+				"user_flashes" : "Işık patlamaları",
 				"user_framerate" : "Kare hızı",
 				"user_framerate_we" : "Wallpaper Engine sınırı",
+				"user_idle" : "Şarkı çalmazken arka plan",
+				"user_idle_black" : "Sadece siyah",
+				"user_idle_clouds" : "Bulutların üstünde",
+				"user_idle_dark" : "Karanlık ve sakin",
+				"user_idle_earth" : "Uzaydan Dünya",
+				"user_idle_mountains" : "Gece dağlar",
+				"user_idle_own" : "Kendi resmim",
+				"user_idle_sea" : "Gece deniz",
+				"user_idle_space" : "Kara delik",
+				"user_idle_wolf" : "Kurt ve ay",
+				"user_idleimage" : "Kendi resmim (dosya seç)",
 				"user_language" : "Ekran dili",
 				"user_lyricsoffset" : "Söz zamanlaması (saniye)",
+				"user_particles" : "Parçacıklar",
+				"user_songinfo" : "Şarkı adını ve kapağı göster",
+				"user_summary" : "Şarkının ne anlattığını göster",
+				"user_textsize" : "Metin boyutu (%)",
 				"user_theme" : "Tema",
 				"user_theme_0" : "İlkbahar",
 				"user_theme_1" : "Yaz",
@@ -394,10 +664,15 @@
 				"user_theme_7" : "Okyanus",
 				"user_theme_8" : "Şehir",
 				"user_theme_9" : "Parti",
-				"user_theme_auto" : "Otomatik (şarkıya göre)"
+				"user_theme_auto" : "Otomatik (şarkıya göre)",
+				"user_translation" : "Canlı çeviri (MyMemory ile)",
+				"user_translation_off" : "Kapalı",
+				"user_transmail" : "MyMemory için e-postan (isteğe bağlı, daha yüksek sınır)"
 			},
 			"uk-ua" : 
 			{
+				"user_accent" : "Власний колір (чорний = автоматично)",
+				"user_brightness" : "Яскравість тла (%)",
 				"user_covertint" : "Відтінок у колір обкладинки",
 				"user_effects" : "Ефекти едиту",
 				"user_effects_calm" : "Спокійно",
@@ -407,10 +682,26 @@
 				"user_emphasis_normal" : "Звичайно",
 				"user_emphasis_off" : "Вимк.",
 				"user_emphasis_strong" : "Сильно",
+				"user_flashes" : "Спалахи",
 				"user_framerate" : "Частота кадрів",
 				"user_framerate_we" : "Ліміт Wallpaper Engine",
+				"user_idle" : "Фон, коли музика не грає",
+				"user_idle_black" : "Просто чорний",
+				"user_idle_clouds" : "Над хмарами",
+				"user_idle_dark" : "Темний і спокійний",
+				"user_idle_earth" : "Земля з космосу",
+				"user_idle_mountains" : "Гори вночі",
+				"user_idle_own" : "Власне зображення",
+				"user_idle_sea" : "Море вночі",
+				"user_idle_space" : "Чорна діра",
+				"user_idle_wolf" : "Вовк і місяць",
+				"user_idleimage" : "Власне зображення (вибрати файл)",
 				"user_language" : "Мова на екрані",
 				"user_lyricsoffset" : "Зсув тексту (секунди)",
+				"user_particles" : "Частинки",
+				"user_songinfo" : "Показувати назву й обкладинку",
+				"user_summary" : "Показувати, про що пісня",
+				"user_textsize" : "Розмір тексту (%)",
 				"user_theme" : "Тема",
 				"user_theme_0" : "Весна",
 				"user_theme_1" : "Літо",
@@ -424,15 +715,31 @@
 				"user_theme_7" : "Океан",
 				"user_theme_8" : "Місто",
 				"user_theme_9" : "Вечірка",
-				"user_theme_auto" : "Автоматично (під пісню)"
+				"user_theme_auto" : "Автоматично (під пісню)",
+				"user_translation" : "Живий переклад (через MyMemory)",
+				"user_translation_off" : "Вимк.",
+				"user_transmail" : "Ваш e-mail для MyMemory (необовʼязково, вищий ліміт)"
 			}
 		},
 		"properties" : 
 		{
+			"brightness" : 
+			{
+				"fraction" : false,
+				"index" : 8,
+				"max" : 130,
+				"min" : 30,
+				"order" : 113,
+				"precision" : 0,
+				"step" : 5,
+				"text" : "user_brightness",
+				"type" : "slider",
+				"value" : 100
+			},
 			"covertint" : 
 			{
 				"index" : 4,
-				"order" : 104,
+				"order" : 109,
 				"text" : "user_covertint",
 				"type" : "bool",
 				"value" : true
@@ -455,7 +762,7 @@
 						"value" : "1.5"
 					}
 				],
-				"order" : 102,
+				"order" : 107,
 				"text" : "user_effects",
 				"type" : "combo",
 				"value" : "1"
@@ -478,10 +785,18 @@
 						"value" : "2"
 					}
 				],
-				"order" : 103,
+				"order" : 108,
 				"text" : "user_emphasis",
 				"type" : "combo",
 				"value" : "1"
+			},
+			"flashes" : 
+			{
+				"index" : 9,
+				"order" : 114,
+				"text" : "user_flashes",
+				"type" : "bool",
+				"value" : true
 			},
 			"framerate" : 
 			{
@@ -505,10 +820,66 @@
 						"value" : "0"
 					}
 				],
-				"order" : 106,
+				"order" : 111,
 				"text" : "user_framerate",
 				"type" : "combo",
 				"value" : "60"
+			},
+			"idle" : 
+			{
+				"index" : 15,
+				"options" : 
+				[
+					{
+						"label" : "user_idle_dark",
+						"value" : "dark"
+					},
+					{
+						"label" : "user_idle_mountains",
+						"value" : "mountains"
+					},
+					{
+						"label" : "user_idle_sea",
+						"value" : "sea"
+					},
+					{
+						"label" : "user_idle_clouds",
+						"value" : "clouds"
+					},
+					{
+						"label" : "user_idle_wolf",
+						"value" : "wolf"
+					},
+					{
+						"label" : "user_idle_earth",
+						"value" : "earth"
+					},
+					{
+						"label" : "user_idle_space",
+						"value" : "space"
+					},
+					{
+						"label" : "user_idle_black",
+						"value" : "black"
+					},
+					{
+						"label" : "user_idle_own",
+						"value" : "own"
+					}
+				],
+				"order" : 105,
+				"text" : "user_idle",
+				"type" : "combo",
+				"value" : "dark"
+			},
+			"idleimage" : 
+			{
+				"condition" : "idle.value == 'own'",
+				"index" : 16,
+				"order" : 106,
+				"text" : "user_idleimage",
+				"type" : "file",
+				"value" : ""
 			},
 			"language" : 
 			{
@@ -575,19 +946,56 @@
 				"index" : 5,
 				"max" : 3,
 				"min" : -3,
-				"order" : 105,
+				"order" : 110,
 				"precision" : 1,
 				"step" : 0.1,
 				"text" : "user_lyricsoffset",
 				"type" : "slider",
 				"value" : 0
 			},
+			"particles" : 
+			{
+				"index" : 10,
+				"order" : 115,
+				"text" : "user_particles",
+				"type" : "bool",
+				"value" : true
+			},
 			"schemecolor" : 
 			{
-				"order" : 7,
-				"text" : "ui_browse_properties_scheme_color",
+				"order" : 99,
+				"text" : "user_accent",
 				"type" : "color",
 				"value" : "0 0 0"
+			},
+			"songinfo" : 
+			{
+				"index" : 11,
+				"order" : 116,
+				"text" : "user_songinfo",
+				"type" : "bool",
+				"value" : true
+			},
+			"summary" : 
+			{
+				"index" : 14,
+				"order" : 103,
+				"text" : "user_summary",
+				"type" : "bool",
+				"value" : true
+			},
+			"textsize" : 
+			{
+				"fraction" : false,
+				"index" : 7,
+				"max" : 120,
+				"min" : 60,
+				"order" : 112,
+				"precision" : 0,
+				"step" : 5,
+				"text" : "user_textsize",
+				"type" : "slider",
+				"value" : 100
 			},
 			"theme" : 
 			{
@@ -647,15 +1055,86 @@
 						"value" : "3"
 					}
 				],
-				"order" : 101,
+				"order" : 104,
 				"text" : "user_theme",
 				"type" : "combo",
 				"value" : "auto"
+			},
+			"translation" : 
+			{
+				"index" : 12,
+				"options" : 
+				[
+					{
+						"label" : "user_translation_off",
+						"value" : "off"
+					},
+					{
+						"label" : "English",
+						"value" : "en"
+					},
+					{
+						"label" : "Deutsch",
+						"value" : "de"
+					},
+					{
+						"label" : "Русский",
+						"value" : "ru"
+					},
+					{
+						"label" : "Magyar",
+						"value" : "hu"
+					},
+					{
+						"label" : "Español",
+						"value" : "es"
+					},
+					{
+						"label" : "Français",
+						"value" : "fr"
+					},
+					{
+						"label" : "Italiano",
+						"value" : "it"
+					},
+					{
+						"label" : "Português",
+						"value" : "pt"
+					},
+					{
+						"label" : "Polski",
+						"value" : "pl"
+					},
+					{
+						"label" : "Türkçe",
+						"value" : "tr"
+					},
+					{
+						"label" : "Українська",
+						"value" : "uk"
+					},
+					{
+						"label" : "Nederlands",
+						"value" : "nl"
+					}
+				],
+				"order" : 101,
+				"text" : "user_translation",
+				"type" : "combo",
+				"value" : "off"
+			},
+			"transmail" : 
+			{
+				"index" : 13,
+				"order" : 102,
+				"text" : "user_transmail",
+				"type" : "textinput",
+				"value" : ""
 			}
 		},
 		"supportsaudioprocessing" : true
 	},
-	"preview" : "preview.jpg",
+	"preview" : "preview.gif",
 	"ratingsex" : "none",
 	"ratingviolence" : "none",
 	"tags" : [ "Music" ],
