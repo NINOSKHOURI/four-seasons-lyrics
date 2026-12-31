@@ -1,6 +1,6 @@
 {
 	"contentrating": "Everyone",
-	"description": "Turns the song you are playing into a live edit. The album cover is cut to the beat, every line fills in word by word so you can sing along, and the key words slam onto the screen. Each song gets a world that fits it: love, night, rain, ocean, city, party, gold, fury and more. Works with Spotify and any player that shows up in the Windows media overlay. Menus in 12 languages.",
+	"description": "Turns the song you are playing into a live edit. Words slam in one by one, the key word hits huge right inside the line, and a camera flies from line to line. The picture shows what is being sung: eyes, fire, moon, city, money and many more. Upcoming words are already visible, so you can sing along. Pause brakes everything like a tape. Works with Spotify and any player that shows up in the Windows media overlay. Menus in 12 languages.",
 	"file": "index.html",
 	"general": {
 		"properties": {
@@ -183,8 +183,33 @@
 				"fraction": true,
 				"value": 0
 			},
-			"schemecolor": {
+			"framerate": {
 				"order": 6,
+				"index": 6,
+				"type": "combo",
+				"text": "user_framerate",
+				"value": "60",
+				"options": [
+					{
+						"label": "60 FPS",
+						"value": "60"
+					},
+					{
+						"label": "120 FPS",
+						"value": "120"
+					},
+					{
+						"label": "30 FPS",
+						"value": "30"
+					},
+					{
+						"label": "user_framerate_we",
+						"value": "0"
+					}
+				]
+			},
+			"schemecolor": {
+				"order": 7,
 				"text": "ui_browse_properties_scheme_color",
 				"type": "color",
 				"value": "0 0 0"
@@ -206,6 +231,8 @@
 				"user_effects_insane": "Insane",
 				"user_covertint": "Tint with cover colour",
 				"user_lyricsoffset": "Lyrics timing (seconds)",
+				"user_framerate": "Frame rate",
+				"user_framerate_we": "Limit of Wallpaper Engine",
 				"user_theme_0": "Spring",
 				"user_theme_1": "Summer",
 				"user_theme_2": "Autumn",
@@ -233,6 +260,8 @@
 				"user_effects_insane": "Extrem",
 				"user_covertint": "Mit Coverfarbe tönen",
 				"user_lyricsoffset": "Songtext verschieben (Sekunden)",
+				"user_framerate": "Bildrate",
+				"user_framerate_we": "Limit von Wallpaper Engine",
 				"user_theme_0": "Frühling",
 				"user_theme_1": "Sommer",
 				"user_theme_2": "Herbst",
@@ -260,6 +289,8 @@
 				"user_effects_insane": "Безумно",
 				"user_covertint": "Оттенок в цвет обложки",
 				"user_lyricsoffset": "Сдвиг текста (секунды)",
+				"user_framerate": "Частота кадров",
+				"user_framerate_we": "Лимит Wallpaper Engine",
 				"user_theme_0": "Весна",
 				"user_theme_1": "Лето",
 				"user_theme_2": "Осень",
@@ -287,6 +318,8 @@
 				"user_effects_insane": "Őrült",
 				"user_covertint": "Színezés a borító színével",
 				"user_lyricsoffset": "Dalszöveg eltolása (másodperc)",
+				"user_framerate": "Képkockasebesség",
+				"user_framerate_we": "Wallpaper Engine korlátja",
 				"user_theme_0": "Tavasz",
 				"user_theme_1": "Nyár",
 				"user_theme_2": "Ősz",
@@ -314,6 +347,8 @@
 				"user_effects_insane": "Extremo",
 				"user_covertint": "Teñir con el color de la portada",
 				"user_lyricsoffset": "Ajuste de la letra (segundos)",
+				"user_framerate": "Fotogramas por segundo",
+				"user_framerate_we": "Límite de Wallpaper Engine",
 				"user_theme_0": "Primavera",
 				"user_theme_1": "Verano",
 				"user_theme_2": "Otoño",
@@ -341,6 +376,8 @@
 				"user_effects_insane": "Extremo",
 				"user_covertint": "Teñir con el color de la portada",
 				"user_lyricsoffset": "Ajuste de la letra (segundos)",
+				"user_framerate": "Fotogramas por segundo",
+				"user_framerate_we": "Límite de Wallpaper Engine",
 				"user_theme_0": "Primavera",
 				"user_theme_1": "Verano",
 				"user_theme_2": "Otoño",
@@ -368,6 +405,8 @@
 				"user_effects_insane": "Extrême",
 				"user_covertint": "Teinter avec la couleur de la pochette",
 				"user_lyricsoffset": "Décalage des paroles (secondes)",
+				"user_framerate": "Images par seconde",
+				"user_framerate_we": "Limite de Wallpaper Engine",
 				"user_theme_0": "Printemps",
 				"user_theme_1": "Été",
 				"user_theme_2": "Automne",
@@ -395,6 +434,8 @@
 				"user_effects_insane": "Estremo",
 				"user_covertint": "Tinta con il colore della copertina",
 				"user_lyricsoffset": "Sfasamento del testo (secondi)",
+				"user_framerate": "Fotogrammi al secondo",
+				"user_framerate_we": "Limite di Wallpaper Engine",
 				"user_theme_0": "Primavera",
 				"user_theme_1": "Estate",
 				"user_theme_2": "Autunno",
@@ -422,6 +463,8 @@
 				"user_effects_insane": "Extremo",
 				"user_covertint": "Tingir com a cor da capa",
 				"user_lyricsoffset": "Ajuste da letra (segundos)",
+				"user_framerate": "Quadros por segundo",
+				"user_framerate_we": "Limite do Wallpaper Engine",
 				"user_theme_0": "Primavera",
 				"user_theme_1": "Verão",
 				"user_theme_2": "Outono",
@@ -449,6 +492,8 @@
 				"user_effects_insane": "Extremo",
 				"user_covertint": "Tingir com a cor da capa",
 				"user_lyricsoffset": "Ajuste da letra (segundos)",
+				"user_framerate": "Quadros por segundo",
+				"user_framerate_we": "Limite do Wallpaper Engine",
 				"user_theme_0": "Primavera",
 				"user_theme_1": "Verão",
 				"user_theme_2": "Outono",
@@ -476,6 +521,8 @@
 				"user_effects_insane": "Szalone",
 				"user_covertint": "Zabarwienie kolorem okładki",
 				"user_lyricsoffset": "Przesunięcie tekstu (sekundy)",
+				"user_framerate": "Klatki na sekundę",
+				"user_framerate_we": "Limit Wallpaper Engine",
 				"user_theme_0": "Wiosna",
 				"user_theme_1": "Lato",
 				"user_theme_2": "Jesień",
@@ -503,6 +550,8 @@
 				"user_effects_insane": "Çılgın",
 				"user_covertint": "Kapak rengiyle renklendir",
 				"user_lyricsoffset": "Söz zamanlaması (saniye)",
+				"user_framerate": "Kare hızı",
+				"user_framerate_we": "Wallpaper Engine sınırı",
 				"user_theme_0": "İlkbahar",
 				"user_theme_1": "Yaz",
 				"user_theme_2": "Sonbahar",
@@ -530,6 +579,8 @@
 				"user_effects_insane": "Шалено",
 				"user_covertint": "Відтінок у колір обкладинки",
 				"user_lyricsoffset": "Зсув тексту (секунди)",
+				"user_framerate": "Частота кадрів",
+				"user_framerate_we": "Ліміт Wallpaper Engine",
 				"user_theme_0": "Весна",
 				"user_theme_1": "Літо",
 				"user_theme_2": "Осінь",
@@ -557,6 +608,8 @@
 				"user_effects_insane": "Extreem",
 				"user_covertint": "Tinten met de hoeskleur",
 				"user_lyricsoffset": "Timing van de tekst (seconden)",
+				"user_framerate": "Beeldsnelheid",
+				"user_framerate_we": "Limiet van Wallpaper Engine",
 				"user_theme_0": "Lente",
 				"user_theme_1": "Zomer",
 				"user_theme_2": "Herfst",
